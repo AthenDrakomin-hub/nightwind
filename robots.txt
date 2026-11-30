@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+
+Sitemap: https://athendrakomin-hub.github.io/nightwind/sitemap.xml

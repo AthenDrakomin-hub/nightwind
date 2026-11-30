@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>YF 智能热榜 · 开源项目追踪</title>
+<meta name="description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么、有多少人在用。按动量排序，可回看每日与每周榜。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://athendrakomin-hub.github.io/nightwind/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="WebSite">
+<meta property="og:site_name" content="YF 智能热榜">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://athendrakomin-hub.github.io/nightwind/">
+<meta property="og:title" content="YF 智能热榜 · 开源项目追踪">
+<meta property="og:description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么。">
+<meta property="og:image" content="https://athendrakomin-hub.github.io/nightwind/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YF 智能热榜">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YF 智能热榜 · 开源项目追踪">
+<meta name="twitter:description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么。">
+<meta name="twitter:image" content="https://athendrakomin-hub.github.io/nightwind/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"YF 智能热榜","alternateName":"Open Source Radar","url":"https://athendrakomin-hub.github.io/nightwind/","description":"每天挑出正在起势的开源项目，一句话中文说清它是什么、有多少人在用。按动量排序，可回看每日与每周榜。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"YF","logo":{"@type":"ImageObject","url":"https://athendrakomin-hub.github.io/nightwind/og.png"}}}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="side">
+    <div class="side-brand">
+      <span class="brand-mark">YF</span>
+      <span class="brand-name">智能热榜</span>
+    </div>
+
+    <nav class="side-nav" aria-label="榜单日期">
+      <p class="side-label">每日榜 · 每天 09:00 更新</p>
+      <ul id="dayList" class="side-list"></ul>
+      <p class="side-label">专题</p>
+      <ul class="side-list"><li><a href="feishu.html" style="display:block;padding:7px 8px;font-size:13px">飞书 / Lark 生态榜</a></li><li><a href="media.html" style="display:block;padding:7px 8px;font-size:13px">AI 自媒体自动化</a></li></ul>
+      <p class="side-label">每周汇总</p>
+      <ul id="weekList" class="side-list"></ul>
+    </nav>
+
+    <div class="side-foot">
+      <a href="brand.html">品牌与引用</a>
+      <span id="sideUpdated">—</span>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="main-head">
+      <h1 id="boardTitle">开源项目智能热榜</h1>
+      <p class="lede">每天挑出<strong>正在起势</strong>的开源项目。点任意一行看它是干什么的、有多少人在用。</p>
+      <p class="stats" id="stats">
+        <span>收录 <b id="statTotal">—</b></span>
+        <span id="newWrap">新上榜 <b id="statNew">—</b></span>
+        <span id="fastWrap">单日最快 <b id="statFast">—</b></span>
+        <span>更新于 <b id="statAt">—</b></span>
+      </p>
+      <p class="warn" id="accumNote" hidden></p>
+      <p class="archive-note" id="archiveNote" hidden></p>
+    </header>
+
+    <section class="board" id="board">
+      <div class="controls">
+        <div class="seg" role="tablist" aria-label="时间窗">
+          <button role="tab" data-window="1" class="on">24 小时</button>
+          <button role="tab" data-window="7">7 天</button>
+          <button role="tab" data-window="30">30 天</button>
+        </div>
+        <div class="seg" role="tablist" aria-label="分类">
+          <button role="tab" data-cat="全部" class="on">全部</button>
+          <button role="tab" data-cat="AI">AI</button>
+          <button role="tab" data-cat="前端">前端</button>
+          <button role="tab" data-cat="后端">后端</button>
+          <button role="tab" data-cat="DevOps">DevOps</button>
+          <button role="tab" data-cat="工具">工具</button>
+          <button role="tab" data-cat="资源">资源</button>
+        </div>
+        <div class="seg seg-sort" role="tablist" aria-label="排序">
+          <button role="tab" data-sort="momentum" class="on">动量</button>
+          <button role="tab" data-sort="delta">增量</button>
+          <button role="tab" data-sort="stars">星标</button>
+        </div>
+        <input type="search" id="q" placeholder="搜项目 / 语言 / 关键词" aria-label="搜索">
+      </div>
+
+      <div class="thead" aria-hidden="true">
+        <span>#</span><span>项目</span><span class="th-num">星标</span><span class="th-num">增量</span><span class="th-num">动量</span><span class="th-trend">趋势</span>
+      </div>
+      <ol class="list" id="list"></ol>
+      <p class="empty" id="empty" hidden>没有匹配的项目，换个关键词或分类试试。</p>
+    </section>
+
+    <section class="howto">
+      <p>点开任意一行看详情。上方三个按钮切换时间窗、分类和排序——想找"最近在涨的 AI 工具"，就选 AI + 7 天 + 增量。</p>
+      <p>左边时间线存着每天和每周的榜，点进去能回看当时是什么在涨。</p>
+    </section>
+  </main>
+</div>
+
+<script src="radar.js" defer></script>
+</body>
+</html>
