@@ -1,8 +1,8 @@
 {
  "topic": "feishu",
  "title": "飞书 / Lark 开源生态",
- "generated_at": "2026-11-30T09:36:41+00:00",
- "date": "2026-11-30",
+ "generated_at": "2026-12-01T17:10:14+00:00",
+ "date": "2026-12-01",
  "total": 80,
  "queries": [
   "feishu in:name,description,readme",
@@ -18,13 +18,13 @@
   {
    "full_name": "larksuite/cli",
    "lang": "Go",
-   "stars": 18258,
-   "forks": 1379,
-   "issues": 741,
+   "stars": 18266,
+   "forks": 1380,
+   "issues": 735,
    "commits_30d": 17,
    "release": "v1.0.100",
    "release_at": "2026-11-10",
-   "releases_90d": 8,
+   "releases_90d": 7,
    "registry": "",
    "downloads": null,
    "license": "MIT",
@@ -70,7 +70,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 2385,
+   "downloads": 2207,
    "license": "MIT",
    "desc_zh": "飞书官方出品的 OpenClaw 飞书",
    "desc": "飞书官方出品的 OpenClaw 飞书/Lark Channel 插件",
@@ -92,7 +92,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "pypi",
-   "downloads": 649367,
+   "downloads": 641945,
    "license": "MIT",
    "desc_zh": "",
    "desc": "Larksuite development interface SDK",
@@ -128,7 +128,7 @@
   {
    "full_name": "larksuite/node-sdk",
    "lang": "TypeScript",
-   "stars": 300,
+   "stars": 299,
    "forks": 56,
    "issues": 8,
    "commits_30d": 1,
@@ -136,7 +136,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 754244,
+   "downloads": 751565,
    "license": "MIT",
    "desc_zh": "",
    "desc": "larksuite open sdk for nodejs",
@@ -150,7 +150,7 @@
   {
    "full_name": "riba2534/feishu-cli",
    "lang": "Go",
-   "stars": 1459,
+   "stars": 1462,
    "forks": 146,
    "issues": 2,
    "commits_30d": 89,
@@ -172,7 +172,7 @@
   {
    "full_name": "larksuite/lark-openapi-mcp",
    "lang": "TypeScript",
-   "stars": 881,
+   "stars": 880,
    "forks": 120,
    "issues": 75,
    "commits_30d": 0,
@@ -180,7 +180,7 @@
    "release_at": "2025-08-06",
    "releases_90d": 0,
    "registry": "npm",
-   "downloads": 14591,
+   "downloads": 15123,
    "license": "MIT",
    "desc_zh": "官方 OpenAPI MCP",
    "desc": "飞书/Lark官方 OpenAPI MCP",
@@ -246,7 +246,7 @@
    "release_at": "2026-09-23",
    "releases_90d": 1,
    "registry": "pypi",
-   "downloads": 143,
+   "downloads": 120,
    "license": "MIT",
    "desc_zh": "",
    "desc": "Feishu/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent-friendly knowledge base exporter and writer with OAuth 2.0, CLI, TUI & Claude Skills support - 飞书文档 <写入/导出> Markdown | AI Agent 友好型导出-写入工具",
@@ -260,7 +260,7 @@
   {
    "full_name": "modelzen/feishu-codex-bridge",
    "lang": "TypeScript",
-   "stars": 108,
+   "stars": 109,
    "forks": 27,
    "issues": 23,
    "commits_30d": 3,
@@ -268,7 +268,7 @@
    "release_at": "2026-09-24",
    "releases_90d": 4,
    "registry": "npm",
-   "downloads": 44,
+   "downloads": 103,
    "license": "MIT",
    "desc_zh": "把 codex/claude 接入飞书",
    "desc": "把 codex/claude 接入飞书",
@@ -282,7 +282,7 @@
   {
    "full_name": "ConnectAI-E/feishu-openai",
    "lang": "Go",
-   "stars": 5617,
+   "stars": 5615,
    "forks": 917,
    "issues": 89,
    "commits_30d": 0,
@@ -305,9 +305,9 @@
    "full_name": "foxzool/openlark",
    "lang": "Rust",
    "stars": 115,
-   "forks": 30,
-   "issues": 1,
-   "commits_30d": 16,
+   "forks": 31,
+   "issues": 0,
+   "commits_30d": 17,
    "release": "v0.22.0",
    "release_at": "2026-11-12",
    "releases_90d": 2,
@@ -317,7 +317,7 @@
    "desc_zh": "飞书开放平台的非官方 Rust SDK，支持自定义机器人、长连接机器人、云文档、飞书卡片、消息、群组等 API 调用。",
    "desc": "飞书开放平台的非官方 Rust SDK，支持自定义机器人、长连接机器人、云文档、飞书卡片、消息、群组等 API 调用。",
    "owner": "foxzool",
-   "pushed_at": "2026-11-30T02:28:00Z",
+   "pushed_at": "2026-12-01T16:36:45Z",
    "kind": "机器人 / Bot",
    "official": false,
    "score": 2.9,
@@ -326,7 +326,7 @@
   {
    "full_name": "AmbroseX/larksnap",
    "lang": "TypeScript",
-   "stars": 336,
+   "stars": 337,
    "forks": 33,
    "issues": 5,
    "commits_30d": 0,
@@ -378,7 +378,7 @@
    "release_at": "2026-03-15",
    "releases_90d": 0,
    "registry": "npm",
-   "downloads": 243,
+   "downloads": 241,
    "license": "MIT",
    "desc_zh": "两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具",
    "desc": "Feishu / Lark 飞书文档与任务管理工具，支持 MCP 服务器和 CLI + Skill 两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具",
@@ -414,10 +414,10 @@
   {
    "full_name": "adamcavendish/larksuite-oapi-sdk-rs",
    "lang": "Rust",
-   "stars": 12,
-   "forks": 1,
+   "stars": 13,
+   "forks": 2,
    "issues": 1,
-   "commits_30d": 13,
+   "commits_30d": 14,
    "release": "0.3.13",
    "release_at": "2026-10-28",
    "releases_90d": 2,
@@ -427,7 +427,7 @@
    "desc_zh": "",
    "desc": "Rust SDK for Lark / Feishu (飞书) Open Platform APIs, bots, events, WebSockets, and interactive cards.",
    "owner": "adamcavendish",
-   "pushed_at": "2026-11-30T08:15:32Z",
+   "pushed_at": "2026-12-01T07:03:43Z",
    "kind": "机器人 / Bot",
    "official": false,
    "score": 2.4,
@@ -444,7 +444,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "pypi",
-   "downloads": 4,
+   "downloads": 3,
    "license": "Apache-2.0",
    "desc_zh": "知归是一个面向个人使用的 AI 知识归档工具。把内容链接（微信公众号、稀土掘金、GitHub、小红书、抖音、B站）发送给飞书机器人，知归会自动完成内容提取、AI 分类与总结，并将结果沉淀到飞书多维表格中。Send WeChat Article",
    "desc": "知归是一个面向个人使用的 AI 知识归档工具。把内容链接（微信公众号、稀土掘金、GitHub、小红书、抖音、B站）发送给飞书机器人，知归会自动完成内容提取、AI 分类与总结，并将结果沉淀到飞书多维表格中。Send WeChat Article / Douyin / Xiaohongshu / Bilibili links to a Feishu (Lark) bot; auto-extract, AI-summarize and arc",
@@ -458,7 +458,7 @@
   {
    "full_name": "mengxiangsama/feishu-codex-bot",
    "lang": "JavaScript",
-   "stars": 85,
+   "stars": 95,
    "forks": 0,
    "issues": 0,
    "commits_30d": 15,
@@ -510,7 +510,7 @@
    "release_at": "2026-08-27",
    "releases_90d": 0,
    "registry": "npm",
-   "downloads": 134,
+   "downloads": 127,
    "license": "",
    "desc_zh": "机器人桥接，同时支持 Pi 和 DeepSeek Harness（DSH）双平台，随时随地远程与你的编程助手对话",
    "desc": "飞书/Lark 机器人桥接，同时支持 Pi 和 DeepSeek Harness（DSH）双平台，随时随地远程与你的编程助手对话",
@@ -546,7 +546,7 @@
   {
    "full_name": "zarazhangrui/beautiful-feishu-whiteboard",
    "lang": "Shell",
-   "stars": 802,
+   "stars": 805,
    "forks": 57,
    "issues": 4,
    "commits_30d": 0,
@@ -568,7 +568,7 @@
   {
    "full_name": "AlexAnys/feishu-openclaw",
    "lang": "JavaScript",
-   "stars": 316,
+   "stars": 315,
    "forks": 36,
    "issues": 14,
    "commits_30d": 0,
@@ -664,7 +664,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 10,
+   "downloads": 9,
    "license": "MIT",
    "desc_zh": "",
    "desc": "Bridge Claude Code/Codex sessions to a Feishu (Lark) bot",
@@ -686,7 +686,7 @@
    "release_at": "2026-08-25",
    "releases_90d": 0,
    "registry": "npm",
-   "downloads": 395,
+   "downloads": 378,
    "license": "AGPL-3.0",
    "desc_zh": "扫码即用：流式卡片、项目工作区、并行任务、多角色 Agent、跨会话通知、对话内模型",
    "desc": "DeepSeek Harness (dsh) 接入飞书/Lark bot，扫码即用：流式卡片、项目工作区、并行任务、多角色 Agent、跨会话通知、对话内模型/密钥管理与安全网守护（dsh 崩溃后飞书仍可自救）。A scan-to-connect bridge bot connecting DeepSeek Harness (dsh) into Feishu/Lark: streaming cards, workspaces, para",
@@ -708,7 +708,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 8,
+   "downloads": 6,
    "license": "MIT",
    "desc_zh": "",
    "desc": "It lets you use Lark Custom Bot in your n8n workflows.",
@@ -722,7 +722,7 @@
   {
    "full_name": "kylin1020/opencode-feishu-bot",
    "lang": "TypeScript",
-   "stars": 15,
+   "stars": 14,
    "forks": 6,
    "issues": 1,
    "commits_30d": 0,
@@ -752,7 +752,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 10,
+   "downloads": 5,
    "license": "MIT",
    "desc_zh": "当你用飞书玩儿openclaw时，帮你的bot宝子们实现在群中互撩。",
    "desc": "当你用飞书玩儿openclaw时，帮你的bot宝子们实现在群中互撩。",
@@ -774,7 +774,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "pypi",
-   "downloads": 18,
+   "downloads": 16,
    "license": "MIT",
    "desc_zh": "",
    "desc": "SDK for interacting with Feishu(previously Lark)",
@@ -796,7 +796,7 @@
    "release_at": "",
    "releases_90d": null,
    "registry": "npm",
-   "downloads": 70,
+   "downloads": 81,
    "license": "",
    "desc_zh": "",
    "desc": "",
@@ -830,28 +830,6 @@
    "rank": 37
   },
   {
-   "full_name": "hnrobert/feishu-github-tracker",
-   "lang": "Go",
-   "stars": 23,
-   "forks": 4,
-   "issues": 0,
-   "commits_30d": 4,
-   "release": "v1.2.0",
-   "release_at": "2026-07-26",
-   "releases_90d": 0,
-   "registry": "",
-   "downloads": null,
-   "license": "MIT",
-   "desc_zh": "",
-   "desc": "Feishu github tracker bot webhook middleware",
-   "owner": "hnrobert",
-   "pushed_at": "2026-11-01T01:16:54Z",
-   "kind": "机器人 / Bot",
-   "official": false,
-   "score": 1.0,
-   "rank": 38
-  },
-  {
    "full_name": "joewongjc/feishu-claude-code",
    "lang": "Python",
    "stars": 167,
@@ -871,7 +849,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 39
+   "rank": 38
   },
   {
    "full_name": "fastwego/feishu",
@@ -893,7 +871,7 @@
    "kind": "SDK / 客户端库",
    "official": false,
    "score": 0.9,
-   "rank": 40
+   "rank": 39
   },
   {
    "full_name": "rawchen/feishu-bot",
@@ -915,7 +893,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 41
+   "rank": 40
   },
   {
    "full_name": "Mr-KID-github/Dify-FeiShu-bot",
@@ -937,7 +915,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 42
+   "rank": 41
   },
   {
    "full_name": "YuanG1944/message-bridge-opencode-plugin",
@@ -959,7 +937,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 43
+   "rank": 42
   },
   {
    "full_name": "ConnectAI-E/Awesome-BaseScript",
@@ -981,7 +959,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 0.9,
-   "rank": 44
+   "rank": 43
   },
   {
    "full_name": "ztxtxwd/open-feishu-mcp-server",
@@ -1003,7 +981,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 0.9,
-   "rank": 45
+   "rank": 44
   },
   {
    "full_name": "lbb00/remove-feishu-watermark",
@@ -1025,7 +1003,7 @@
    "kind": "其他",
    "official": false,
    "score": 0.9,
-   "rank": 46
+   "rank": 45
   },
   {
    "full_name": "LpcPaul/FeishuCodexBridge",
@@ -1047,7 +1025,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 47
+   "rank": 46
   },
   {
    "full_name": "LcpMarvel/feishu-whiteboard-pro",
@@ -1069,7 +1047,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 0.9,
-   "rank": 48
+   "rank": 47
   },
   {
    "full_name": "starccy/feishu-unreadme",
@@ -1091,7 +1069,7 @@
    "kind": "其他",
    "official": false,
    "score": 0.9,
-   "rank": 49
+   "rank": 48
   },
   {
    "full_name": "geekjourneyx/feishu-md2wechat",
@@ -1113,7 +1091,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 0.9,
-   "rank": 50
+   "rank": 49
   },
   {
    "full_name": "yjwong/lark-cli",
@@ -1135,7 +1113,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 0.9,
-   "rank": 51
+   "rank": 50
   },
   {
    "full_name": "h296025733-sys/feishu-data-assistant",
@@ -1157,7 +1135,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.9,
-   "rank": 52
+   "rank": 51
   },
   {
    "full_name": "iamkentzhu/lark-bot2bot",
@@ -1179,7 +1157,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.4,
-   "rank": 53
+   "rank": 52
   },
   {
    "full_name": "xiaomochn/openclaw-feishu-swarm",
@@ -1201,7 +1179,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.4,
-   "rank": 54
+   "rank": 53
   },
   {
    "full_name": "z562261070/Cailianpress-Feishu-Bot",
@@ -1220,6 +1198,28 @@
    "desc": "财联社信息传到飞书",
    "owner": "z562261070",
    "pushed_at": "2026-10-24T16:54:40Z",
+   "kind": "机器人 / Bot",
+   "official": false,
+   "score": 0.4,
+   "rank": 54
+  },
+  {
+   "full_name": "hnrobert/feishu-github-tracker",
+   "lang": "Go",
+   "stars": 23,
+   "forks": 4,
+   "issues": 0,
+   "commits_30d": 0,
+   "release": "v1.2.0",
+   "release_at": "2026-07-26",
+   "releases_90d": 0,
+   "registry": "",
+   "downloads": null,
+   "license": "MIT",
+   "desc_zh": "",
+   "desc": "Feishu github tracker bot webhook middleware",
+   "owner": "hnrobert",
+   "pushed_at": "2026-11-01T01:16:54Z",
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.4,
@@ -1329,7 +1329,7 @@
    "desc_zh": "",
    "desc": "feishu custom bot action",
    "owner": "foxundermoon",
-   "pushed_at": "2026-11-28T02:00:06Z",
+   "pushed_at": "2026-12-01T00:57:02Z",
    "kind": "机器人 / Bot",
    "official": false,
    "score": 0.4,
