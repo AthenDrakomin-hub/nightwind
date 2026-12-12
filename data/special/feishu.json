@@ -1,7 +1,7 @@
 {
  "topic": "feishu",
  "title": "飞书 / Lark 开源生态",
- "generated_at": "2026-12-12T11:58:34+00:00",
+ "generated_at": "2026-12-12T12:11:34+00:00",
  "date": "2026-12-12",
  "total": 80,
  "queries": [
@@ -214,28 +214,6 @@
    "rank": 9
   },
   {
-   "full_name": "leemysw/feishu-docx",
-   "lang": "Python",
-   "stars": 279,
-   "forks": 42,
-   "issues": 1,
-   "commits_30d": 4,
-   "release": "v0.2.8",
-   "release_at": "2026-09-23",
-   "releases_90d": 1,
-   "registry": "pypi",
-   "downloads": 155,
-   "license": "MIT",
-   "desc_zh": "飞书/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent友好型知识库导出器和编写器，支持 OAuth 2.0、CLI、TUI 和 Claude 技能 - 飞书文档 <写入/导出> Markdown | AI Agent友好型导出-读取工具",
-   "desc": "Feishu/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent-friendly knowledge base exporter and writer with OAuth 2.0, CLI, TUI & Claude Skills support - 飞书文档 <写入/导出> Markdown | AI Agent 友好型导出-写入工具",
-   "owner": "leemysw",
-   "pushed_at": "2026-11-15T16:15:25Z",
-   "kind": "MCP / AI",
-   "official": false,
-   "score": 3.6,
-   "rank": 10
-  },
-  {
    "full_name": "modelzen/feishu-codex-bridge",
    "lang": "TypeScript",
    "stars": 110,
@@ -255,7 +233,7 @@
    "kind": "MCP / AI",
    "official": false,
    "score": 3.5,
-   "rank": 11
+   "rank": 10
   },
   {
    "full_name": "ConnectAI-E/feishu-openai",
@@ -277,7 +255,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 3.2,
-   "rank": 12
+   "rank": 11
   },
   {
    "full_name": "ysenman/feishu-muse-bridge",
@@ -299,7 +277,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 3.0,
-   "rank": 13
+   "rank": 12
   },
   {
    "full_name": "yakwu/orca-feishu-bots",
@@ -321,7 +299,7 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 3.0,
-   "rank": 14
+   "rank": 13
   },
   {
    "full_name": "foxzool/openlark",
@@ -343,6 +321,28 @@
    "kind": "机器人 / Bot",
    "official": false,
    "score": 2.9,
+   "rank": 14
+  },
+  {
+   "full_name": "leemysw/feishu-docx",
+   "lang": "Python",
+   "stars": 279,
+   "forks": 42,
+   "issues": 1,
+   "commits_30d": 4,
+   "release": "v0.2.8",
+   "release_at": "2026-09-23",
+   "releases_90d": 1,
+   "registry": "pypi",
+   "downloads": null,
+   "license": "MIT",
+   "desc_zh": "飞书/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent友好型知识库导出器和编写器，支持 OAuth 2.0、CLI、TUI 和 Claude 技能 - 飞书文档 <写入/导出> Markdown | AI Agent友好型导出-读取工具",
+   "desc": "Feishu/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent-friendly knowledge base exporter and writer with OAuth 2.0, CLI, TUI & Claude Skills support - 飞书文档 <写入/导出> Markdown | AI Agent 友好型导出-写入工具",
+   "owner": "leemysw",
+   "pushed_at": "2026-11-15T16:15:25Z",
+   "kind": "MCP / AI",
+   "official": false,
+   "score": 2.8,
    "rank": 15
   },
   {
@@ -688,7 +688,7 @@
    "registry": "npm",
    "downloads": 15,
    "license": "MIT",
-   "desc_zh": "将 Claude Code/Codex 会话桥接至飞书 (Lark) 机器人",
+   "desc_zh": "将 Claude Code/Codex 会话桥接到飞书 (Lark) 机器人",
    "desc": "Bridge Claude Code/Codex sessions to a Feishu (Lark) bot",
    "owner": "Blackman99",
    "pushed_at": "2026-09-13T01:21:43Z",
@@ -1480,7 +1480,7 @@
    "registry": "npm",
    "downloads": null,
    "license": "MIT",
-   "desc_zh": "",
+   "desc_zh": "用于 Codex 应用服务器的飞书机器人，采用 Docker 优先部署和 Codex 驱动的引导程序。",
    "desc": "Feishu bot for Codex App Server with Docker-first deployment and Codex-driven bootstrap.",
    "owner": "HOOLC",
    "pushed_at": "2026-03-10T12:27:25Z",
