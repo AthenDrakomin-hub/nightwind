@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>API · YF 智能热榜</title>
+<meta name="description" content="YF 智能热榜的开发者接口：只读 JSON 端点、jsDelivr CDN 镜像与可自建的查询 API，含 curl/JavaScript/Python 示例。">
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://yefeng.us.cc/api.html">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="WebPage">
+<meta property="og:site_name" content="YF 智能热榜">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://yefeng.us.cc/api.html">
+<meta property="og:title" content="YF 智能热榜 · API">
+<meta property="og:description" content="只读 JSON 端点与可查询 REST 接口。">
+<meta property="og:image" content="https://yefeng.us.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YF 智能热榜">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YF 智能热榜 · API">
+<meta name="twitter:description" content="只读 JSON 端点与可查询 REST 接口。">
+<meta name="twitter:image" content="https://yefeng.us.cc/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"YF 智能热榜","alternateName":"Open Source Radar","url":"https://yefeng.us.cc/","description":"YF 智能热榜的开发者接口：只读 JSON 端点、jsDelivr CDN 镜像与可自建的查询 API，含 curl/JavaScript/Python 示例。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"YF","logo":{"@type":"ImageObject","url":"https://yefeng.us.cc/og.png"}}}</script>
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="theme-color" content="#111111">
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="side-brand">
+      <span class="brand-mark">YF</span>
+      <span class="brand-name">智能热榜</span>
+    </div>
+    <nav class="side-nav">
+      <p class="side-label">文档</p>
+      <ul class="side-list">
+        <li><a href="./" style="display:block;padding:7px 8px;font-size:13px">← 回到榜单</a></li>
+        <li><a href="llms.txt" style="display:block;padding:7px 8px;font-size:13px">llms.txt（给 AI）</a></li>
+        <li><a href="api.html" style="display:block;padding:7px 8px;font-size:13px">API（本页）</a></li>
+        <li><a href="brand.html" style="display:block;padding:7px 8px;font-size:13px">品牌与引用</a></li>
+      </ul>
+    </nav>
+    <div class="side-foot">
+      <span>CC BY 4.0</span>
+      <span id="sideUpdated">—</span>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="main-head">
+      <p class="topic-kicker">开发者接口</p>
+      <h1>API</h1>
+      <p class="lede">三种读法，按需要选：<strong>直接读静态 JSON</strong>（零配置，现在就能用）、<strong>走 jsDelivr CDN</strong>（更快、可锁版本）、<strong>自建 Worker</strong>（要搜索、过滤、分页时用）。</p>
+    </header>
+
+    <section class="api-sec">
+      <h2>一、静态 JSON（推荐起步）</h2>
+      <p class="api-note">GitHub Pages 托管，返回 <code>Access-Control-Allow-Origin: *</code>，浏览器与服务器都能直接 fetch。路径稳定，不会变。</p>
+      <div class="ep-table">
+        <div class="ep-row"><code>GET /data/index.json</code><span>总索引：所有期号 + 每期 Top3 摘要</span></div>
+        <div class="ep-row"><code>GET /data/monthly/{YYYY-MM}.json</code><span>月榜，如 2026-12</span></div>
+        <div class="ep-row"><code>GET /data/weekly/{YYYY-Www}.json</code><span>周榜，如 2026-W50</span></div>
+        <div class="ep-row"><code>GET /data/daily/{YYYY-MM-DD}.json</code><span>每日精选 Top10，含入选理由</span></div>
+        <div class="ep-row"><code>GET /data/special/{id}.json</code><span>专题：feishu / media / web3d</span></div>
+        <div class="ep-row"><code>GET /data/dataset.jsonld</code><span>Schema.org Dataset 描述</span></div>
+      </div>
+      <p class="api-base">基址：<code>https://yefeng.us.cc</code></p>
+    </section>
+
+    <section class="api-sec">
+      <h2>二、jsDelivr CDN 镜像</h2>
+      <p class="api-note">同一份文件，全球 CDN 加速，自带 <code>max-age</code> 缓存。支持 <code>@main</code>（跟随最新）或 <code>@&lt;tag&gt;</code> 锁版本。</p>
+      <pre class="code">https://cdn.jsdelivr.net/gh/AthenDrakomin-hub/nightwind@main/data/index.json
+https://cdn.jsdelivr.net/gh/AthenDrakomin-hub/nightwind@main/data/weekly/2026-W50.json</pre>
+    </section>
+
+    <section class="api-sec">
+      <h2>三、可查询的 REST API（已部署）</h2>
+      <p class="api-note">静态文件不能带查询参数。<code>?q=3d&scope=all&limit=5</code> 这种能力由一层 Serverless 提供，现已部署在 Cloudflare Workers：</p>
+      <p class="api-base">基址：<code>https://api.yefeng.us.cc</code></p>
+
+      <p class="api-note"><b>端点：</b></p>
+      <div class="ep-table">
+        <div class="ep-row"><code>GET /v1</code><span>能力清单</span></div>
+        <div class="ep-row"><code>GET /v1/index</code><span>总索引</span></div>
+        <div class="ep-row"><code>GET /v1/latest?kind=weekly</code><span>最新一期（weekly / monthly / daily）</span></div>
+        <div class="ep-row"><code>GET /v1/weekly/2026-W50</code><span>指定周；月用 2026-12，日用 2026-12-09</span></div>
+        <div class="ep-row"><code>GET /v1/topics</code><span>专题列表</span></div>
+        <div class="ep-row"><code>GET /v1/topics/web3d</code><span>单个专题</span></div>
+        <div class="ep-row"><code>GET /v1/search?q=3d&scope=all</code><span>搜索与过滤</span></div>
+      </div>
+
+      <p class="api-note"><b>查询参数：</b></p>
+      <div class="ep-table">
+        <div class="ep-row"><code>q</code><span>关键词，匹配项目名 / 中文说明 / 语言 / 分类</span></div>
+        <div class="ep-row"><code>scope</code><span>搜索范围：week（默认）· month · day · all · topic:&lt;id&gt;</span></div>
+        <div class="ep-row"><code>category</code><span>AI · 前端 · 后端 · DevOps · 工具 · 资源 · 其他</span></div>
+        <div class="ep-row"><code>lang</code><span>编程语言，如 TypeScript</span></div>
+        <div class="ep-row"><code>min_stars</code><span>最小星标数</span></div>
+        <div class="ep-row"><code>min_score</code><span>最小分数（动量 / 平均分 / 精选分）</span></div>
+        <div class="ep-row"><code>sort</code><span>rank（默认）· score · stars</span></div>
+        <div class="ep-row"><code>limit</code><span>1–100，默认 20</span></div>
+        <div class="ep-row"><code>offset</code><span>分页偏移，默认 0</span></div>
+      </div>
+
+      <p class="api-note"><b>自建：</b>完整代码在仓库 <code>scripts/worker.js</code>。改数据源或加鉴权后重新上传即可（Cloudflare 免费额度 10 万请求/天）。</p>
+    </section>
+
+    <section class="api-sec">
+      <h2>调用示例</h2>
+
+      <p class="api-label">curl</p>
+      <pre class="code"># 最新周榜前 10
+curl -s "https://yefeng.us.cc/data/weekly/2026-W50.json" \
+  | jq '.items[:10] | .[] | {rank, full_name, stars, avg_score}'
+
+# 用 Worker 搜「3D」相关的前端项目
+curl -s "https://api.yefeng.us.cc/v1/search?q=3d&category=前端&limit=5" \
+  | jq '.items[] | {full_name, desc_zh}'</pre>
+
+      <p class="api-label">JavaScript</p>
+      <pre class="code">const BASE = "https://yefeng.us.cc/data";
+
+// 1) 先拿索引，知道有哪些期
+const idx = await fetch(`${BASE}/index.json`).then(r =&gt; r.json());
+const week = idx.weeks[0].week;           // "2026-W50"
+
+// 2) 再取那一期
+const doc = await fetch(`${BASE}/weekly/${week}.json`).then(r =&gt; r.json());
+const top5 = doc.items.slice(0, 5).map(({ full_name, desc_zh, stars }) =&gt;
+  `${full_name} (${stars}★) — ${desc_zh}`);
+
+console.log(top5.join("\n"));</pre>
+
+      <p class="api-label">Python</p>
+      <pre class="code">import json, urllib.request
+
+BASE = "https://yefeng.us.cc/data"
+
+def get(path):
+    with urllib.request.urlopen(f"{BASE}/{path}", timeout=20) as r:
+        return json.loads(r.read())
+
+idx = get("index.json")
+week = idx["weeks"][0]["week"]
+doc = get(f"weekly/{week}.json")
+
+for it in doc["items"][:10]:
+    print(it["rank"], it["full_name"], it.get("avg_score"), it["desc_zh"])</pre>
+    </section>
+
+    <section class="api-sec">
+      <h2>数据结构</h2>
+      <p class="api-note">所有端点共用同一套字段名。缺的字段表示该期没有这个维度的数据（例如日榜没有 <code>days</code>，周榜没有 <code>d1</code>）。</p>
+      <div class="ep-table">
+        <div class="ep-row"><code>full_name</code><span>仓库全名，如 mrdoob/three.js</span></div>
+        <div class="ep-row"><code>desc_zh</code><span>中文一句话说明（人工校对）</span></div>
+        <div class="ep-row"><code>category / lang</code><span>方向与主要语言</span></div>
+        <div class="ep-row"><code>stars</code><span>当前星标数</span></div>
+        <div class="ep-row"><code>d1 / d7 / d30</code><span>近 1 / 7 / 30 天增量（仅日榜）</span></div>
+        <div class="ep-row"><code>momentum</code><span>动量分 0–100（日榜）</span></div>
+        <div class="ep-row"><code>avg_score</code><span>平均动量分（周榜 / 月榜）</span></div>
+        <div class="ep-row"><code>d_per_day</code><span>平均每日增量（周榜 / 月榜）</span></div>
+        <div class="ep-row"><code>days</code><span>该期上榜天数（周榜 / 月榜）</span></div>
+        <div class="ep-row"><code>pick_score / reason</code><span>精选分与入选理由（日精选）</span></div>
+        <div class="ep-row"><code>commits_30d / releases_90d</code><span>活跃度指标</span></div>
+        <div class="ep-row"><code>downloads / registry</code><span>周下载量与来源（npm / pypi）</span></div>
+        <div class="ep-row"><code>license</code><span>SPDX 协议标识</span></div>
+      </div>
+    </section>
+
+    <section class="api-sec">
+      <h2>限制与约定</h2>
+      <ul class="api-steps">
+        <li><b>无鉴权、无配额</b>：静态端点直接可读；自建 Worker 受 Cloudflare 免费额度限制</li>
+        <li><b>更新频率</b>：每天 09:00（北京时间）重建，索引与会话内的数据同步更新</li>
+        <li><b>缓存</b>：历史期号内容不可变，可长缓存；<code>index.json</code> 与最新一期建议 10 分钟</li>
+        <li><b>分数含义</b>：<code>momentum</code> 与 <code>avg_score</code> 是相对值，<b>跨期不可直接比较大小</b></li>
+        <li><b>引用</b>：数据以 CC BY 4.0 释出，注明「YF 智能热榜」并附链接即可</li>
+        <li><b>错误格式</b>（Worker）：<code>{"error":{"code":"...","message":"...","hint":"..."}}</code></li>
+      </ul>
+    </section>
+  </main>
+</div>
+</body>
+</html>

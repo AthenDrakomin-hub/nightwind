@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="YF">
+  <!-- YF 标记：黑底白字，无圆角 -->
+  <rect width="64" height="64" fill="#111111"/>
+  <g fill="#ffffff">
+    <!-- Y -->
+    <path d="M13 14h8.2L27 25.6 32.8 14H41L30.6 31.4V50h-7.2V31.4L13 14z" transform="translate(0 0)"/>
+    <!-- F -->
+    <path d="M36 14h19v6.6H43.2v7.2h8.6v6.6h-8.6V50H36V14z"/>
+  </g>
+</svg>

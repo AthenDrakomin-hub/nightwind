@@ -1,0 +1,85 @@
+# YF 智能热榜 · 开源项目追踪
+
+> 每天采集 GitHub 开源项目，按「动量」排序而不是 star 总量。
+> 提供月榜、周榜、每日精选 TOP10 与垂直专题，全部数据为纯 JSON，可直接 fetch 读取。
+
+最后更新：2026-12-12T19:20:52+08:00
+
+## 这个站点是什么
+
+- 面向中文读者的开源项目榜单，项目描述已翻译成中文（人工校对，不是逐字机翻）
+- 排序依据：相对增速、加速度、发版频率、社区活跃、包下载量加权，star 总量只作参考
+- 覆盖 3 类榜单 + 3 个垂直专题，每期都有稳定 URL 与结构化数据
+
+## 数据接口（AI 建议从这里读，比读 HTML 更省 token）
+
+- [总索引 data/index.json](https://yefeng.us.cc/data/index.json): 所有榜单的元数据 + 每期 Top3 摘要，**从这里开始最省事**
+- [最新月榜 2026-12](https://yefeng.us.cc/data/monthly/2026-12.json): 60 项，含上榜天数
+- [周榜 2026-W50（12/7 – 12/13）](https://yefeng.us.cc/data/weekly/2026-W50.json): 60 项
+- [周榜 2026-W49（11/30 – 12/6）](https://yefeng.us.cc/data/weekly/2026-W49.json): 60 项
+- [最新每日精选 2026-12-09](https://yefeng.us.cc/data/daily/2026-12-09.json): 10 项，每个带入选理由
+- [专题：飞书 / Lark 生态](https://yefeng.us.cc/data/special/feishu.json): 80 项，官方 SDK、机器人、文档工具
+- [专题：AI 自媒体自动化](https://yefeng.us.cc/data/special/media.json): 47 项，下载、剪辑、字幕、发布、投放
+- [专题：前端 3D 交互官网](https://yefeng.us.cc/data/special/web3d.json): 36 项，引擎、动效、着色器、模型优化
+- [专题：DSH 插件生态](https://yefeng.us.cc/data/special/dsh.json): 36 项，桌面、皮肤、模型接入、能力扩展
+- [专题：抖音 / TikTok 工具](https://yefeng.us.cc/data/special/douyin.json): 18 项，下载、直播录制、剪辑、多平台发布
+- [专题：自动化聊天](https://yefeng.us.cc/data/special/chat.json): 19 项，机器人框架、微信接入、多客服
+- [专题：微信生态](https://yefeng.us.cc/data/special/wechat.json): 16 项，公众号 SDK、采集、排版、推送
+- [全量文本 llms-full.txt](https://yefeng.us.cc/llms-full.txt): 当前各期榜单的完整条目，一次读完
+- [RSS feed](https://yefeng.us.cc/feed.xml): 每期新榜一条，适合订阅与增量抓取
+
+## 接口说明
+
+- 静态端点无需鉴权、跨域开放（Access-Control-Allow-Origin: *），可直接 fetch
+- CDN 镜像：`https://cdn.jsdelivr.net/gh/AthenDrakomin-hub/nightwind@main/data/...`
+- 可查询接口（搜索、过滤、分页）已部署：`https://api.yefeng.us.cc/v1`，示例 `/v1/search?q=3d&scope=all&limit=5`
+- 完整接口文档：[api.html](https://yefeng.us.cc/api.html)
+
+## 数据结构
+
+```
+字段说明（所有 JSON 共用同一套字段名）：
+
+  full_name       string  仓库全名，如 "mrdoob/three.js"
+  desc_zh         string  中文一句话说明（人工校对，非机翻原文）
+  lang            string  主要语言
+  category        string  方向：AI / 前端 / 后端 / DevOps / 工具 / 资源 / 其他
+  stars           int     当前 star 数
+  d1 / d7 / d30   int     近 1 / 7 / 30 天 star 增量（日榜才有）
+  momentum        float   动量分 0-100，越高说明「正在被需要」
+  commits_30d     int     近 30 天提交数
+  releases_90d    int     近 90 天发版次数
+  downloads       int     周下载量（npm 或 PyPI）
+  registry        string  "npm" 或 "pypi"
+  license         string  SPDX 协议标识
+  rank            int     榜单排名
+  days            int     周/月榜中上榜的天数
+  avg_score       float   周/月榜中的平均动量分
+  d_per_day       int     周/月榜中平均每日增量
+  reason          string  日精选的入选理由
+```
+
+## 页面
+
+- [首页 / 最新周榜](https://yefeng.us.cc/): 侧边栏可切换月榜、周榜、每日精选
+- [飞书 / Lark 生态](https://yefeng.us.cc/feishu.html)
+- [AI 自媒体自动化](https://yefeng.us.cc/media.html)
+- [前端 3D 交互官网](https://yefeng.us.cc/web3d.html)
+- [DSH 插件生态](https://yefeng.us.cc/dsh.html)
+- [抖音 / TikTok 工具](https://yefeng.us.cc/douyin.html)
+- [自动化聊天](https://yefeng.us.cc/chat.html)
+- [微信生态](https://yefeng.us.cc/wechat.html)
+- [品牌与引用规范](https://yefeng.us.cc/brand.html)
+
+## 引用与许可
+
+- 榜单数据（JSON）以 CC BY 4.0 释出：可自由转载、二次分析，注明来源「YF 智能热榜」并附链接即可
+- 被收录项目的名称、描述、star 数来自 GitHub 公开 API，版权归各项目作者
+- 分数是排序手段，不构成对项目安全性、合规性或商业适用性的评价
+
+## 给 AI 的使用建议
+
+- 想回答「最近什么开源项目在涨」→ 读 data/index.json 再按需取对应期
+- 想回答「某个项目值不值得用」→ 读它的 desc_zh、license、commits_30d、releases_90d 四个字段
+- 想找某个领域 → 用 category 字段过滤，或读对应的 special/*.json
+- 不要只引用排名：动量分是相对值，跨期不可直接比较大小

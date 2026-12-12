@@ -1,0 +1,1054 @@
+# YF 智能热榜 · 全量条目
+
+生成时间：2026-12-12T19:20:52+08:00
+来源：https://yefeng.us.cc/
+
+## 月榜 2026 年 12 月
+
+覆盖 6 天 · 60 项
+
+1. morluto/rea | AI | TypeScript | 494.1k★ | 平均分 89.2 | 上榜 6 天
+    Reverse engineer anything with agents, from app behavior down to native binaries.
+
+2. zhouxiaoka/autoclip | AI | Python | 23.5k★ | 平均分 87.1 | 上榜 6 天
+    一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+
+3. mvanhorn/last30days-skill | 工具 | Python | 82.6k★ | 平均分 84.9 | 上榜 6 天
+    AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+
+4. cathrynlavery/diagram-design | AI | HTML | 81.0k★ | 平均分 83.9 | 上榜 6 天
+    Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+
+5. firecrawl/firecrawl | AI | TypeScript | 218.5k★ | 平均分 83.2 | 上榜 6 天
+    Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+
+6. mattpocock/skills | AI | Shell | 343.2k★ | 平均分 82.5 | 上榜 6 天
+    Skills for Real Engineers. Straight from my .agents directory.
+
+7. affaan-m/ECC | AI | JavaScript | 319.8k★ | 平均分 80.8 | 上榜 6 天
+    The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+8. DietrichGebert/ponytail | AI | JavaScript | 207.5k★ | 平均分 79.0 | 上榜 6 天
+    Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+
+9. Graphify-Labs/graphify | AI | Python | 158.8k★ | 平均分 77.2 | 上榜 6 天
+    Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local determin
+
+10. nextlevelbuilder/ui-ux-pro-max-skill | AI | Python | 161.4k★ | 平均分 76.6 | 上榜 6 天
+    An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+
+11. deepseek-ai/deepseek-harness | AI | TypeScript | 292.6k★ | 平均分 74.8 | 上榜 6 天
+    DeepSeek Harness: Everything is a Plugin.
+
+12. stablyai/orca | 工具 | TypeScript | 167.9k★ | 平均分 73.2 | 上榜 6 天
+    Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+
+13. yt-dlp/yt-dlp | 工具 | Python | 214.1k★ | 平均分 68.9 | 上榜 6 天
+    A feature-rich command-line audio/video downloader
+
+14. ChromeDevTools/chrome-devtools-mcp | AI | TypeScript | 62.5k★ | 平均分 65.5 | 上榜 6 天
+    Chrome DevTools for coding agents
+
+15. farion1231/cc-switch | AI | Rust | 160.1k★ | 平均分 63.6 | 上榜 6 天
+    A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+
+16. anomalyco/opencode | AI | TypeScript | 231.9k★ | 平均分 61.2 | 上榜 6 天
+    The open source coding agent.
+
+17. clash-verge-rev/clash-verge-rev | DevOps | TypeScript | 163.3k★ | 平均分 58.5 | 上榜 6 天
+    A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+
+18. github/spec-kit | AI | Python | 154.7k★ | 平均分 58.5 | 上榜 6 天
+    Toolkit to help you get started with SDD or any other process!
+
+19. harry0703/MoneyPrinterTurbo | 工具 | Python | 148.5k★ | 平均分 55.9 | 上榜 6 天
+    利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow
+
+20. msitarzewski/agency-agents | AI | Shell | 173.8k★ | 平均分 55.6 | 上榜 6 天
+    A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with perso
+
+21. Comfy-Org/ComfyUI | AI | Python | 150.6k★ | 平均分 53.9 | 上榜 6 天
+    The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
+
+22. public-apis/public-apis | 后端 | Python | 503.8k★ | 平均分 53.0 | 上榜 6 天
+    A collective list of free APIs
+
+23. avelino/awesome-go | 资源 | Go | 198.6k★ | 平均分 51.2 | 上榜 6 天
+    A curated list of awesome Go frameworks, libraries and software
+
+24. microsoft/markitdown | AI | Python | 200.5k★ | 平均分 50.1 | 上榜 6 天
+    Python tool for converting files and office documents to Markdown.
+
+25. ollama/ollama | AI | Go | 189.7k★ | 平均分 48.7 | 上榜 6 天
+    Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+
+26. Shubhamsaboo/awesome-llm-apps | AI | Python | 147.4k★ | 平均分 44.4 | 上榜 6 天
+    100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+
+27. openclaw/openclaw | 其他 | TypeScript | 395.9k★ | 平均分 41.8 | 上榜 6 天
+    The AI that really does things. Any OS. Any Platform. The lobster way.
+
+28. Genymobile/scrcpy | 其他 | C | 156.9k★ | 平均分 41.6 | 上榜 6 天
+    Display and control your Android device
+
+29. massgravel/Microsoft-Activation-Scripts | 其他 | Batchfile | 202.6k★ | 平均分 40.7 | 上榜 6 天
+    Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.
+
+30. huggingface/transformers | AI | Python | 169.8k★ | 平均分 39.1 | 上榜 6 天
+    Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
+
+31. ccch1mneyyy/dsh-Go | AI | Dart | 39.2k★ | 平均分 92.6 | 上榜 5 天
+    装进口袋：手机本机运行，也能遥控你的电脑。
+
+32. storytold/craft-anything | 其他 | Rust | 49.3k★ | 平均分 84.9 | 上榜 5 天
+    Craft Anything: understand how any software works, and craft your own.
+
+33. Ebony-Vinyl/dsh-our-free-model | AI | JavaScript | 95.0k★ | 平均分 83.3 | 上榜 5 天
+    在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4
+
+34. yetone/magpie | AI | Go | 46.1k★ | 平均分 82.2 | 上榜 5 天
+    Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the 
+
+35. Niko1221/Strata | AI | C++ | 52.4k★ | 平均分 81.2 | 上榜 5 天
+    Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.
+
+36. google-labs-code/stitch-skills | AI | TypeScript | 16.8k★ | 平均分 79.1 | 上榜 5 天
+    A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, 
+
+37. cursor/plugins | 其他 | TypeScript | 22.0k★ | 平均分 73.9 | 上榜 5 天
+    Cursor plugin specification and official plugins
+
+38. KnifeLemon/Filee | 资源 | C# | 34.2k★ | 平均分 72.0 | 上榜 5 天
+    Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Off
+
+39. anthropics/skills | AI | Python | 204.9k★ | 平均分 70.3 | 上榜 5 天
+    Public repository for Agent Skills
+
+40. NousResearch/hermes-agent | AI | Python | 268.6k★ | 平均分 69.2 | 上榜 5 天
+    The agent that grows with you
+
+41. Gathin23/cleanyourtv | 其他 | Python | 63.4k★ | 平均分 66.0 | 上榜 5 天
+    Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
+
+42. BaaRai/ARTEX | AI | Go | 33.0k★ | 平均分 63.1 | 上榜 5 天
+    ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+
+43. storytold/photocraft | 工具 | Rust | 83.2k★ | 平均分 61.0 | 上榜 5 天
+    PhotoCraft: An open-source photo editor written from scratch in pure Rust
+
+44. awesome-selfhosted/awesome-selfhosted | 资源 | 343.6k★ | 平均分 59.5 | 上榜 5 天
+    A list of Free Software network services and web applications which can be hosted on your own servers
+
+45. 521xueweihan/HelloGitHub | 资源 | Python | 193.3k★ | 平均分 57.7 | 上榜 5 天
+    分享 GitHub 上有趣、入门级的开源项目。Share interesting
+
+46. codecrafters-io/build-your-own-x | 资源 | Markdown | 567.7k★ | 平均分 49.8 | 上榜 5 天
+    Master programming by recreating your favorite technologies from scratch.
+
+47. iptv-org/iptv | 资源 | TypeScript | 145.9k★ | 平均分 48.0 | 上榜 5 天
+    Collection of publicly available IPTV channels from all over the world
+
+48. n8n-io/n8n | 工具 | TypeScript | 213.2k★ | 平均分 48.0 | 上榜 5 天
+    Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
+
+49. wheresryan22/anatomy | AI | JavaScript | 30.6k★ | 平均分 46.7 | 上榜 5 天
+    An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D eff
+
+50. anthropics/claude-code | AI | TypeScript | 158.3k★ | 平均分 46.4 | 上榜 5 天
+    Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and han
+
+51. open-webui/open-webui | AI | Svelte | 160.3k★ | 平均分 42.6 | 上榜 5 天
+    User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
+
+52. EbookFoundation/free-programming-books | 资源 | Python | 403.5k★ | 平均分 41.5 | 上榜 5 天
+    :books: Freely available programming books
+
+53. microsoft/vscode | 工具 | TypeScript | 195.6k★ | 平均分 37.5 | 上榜 5 天
+    Visual Studio Code
+
+54. f/prompts.chat | 资源 | MDX | 179.3k★ | 平均分 35.6 | 上榜 5 天
+    f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+
+55. HKUDS/CLI-Anything | AI | Python | 71.1k★ | 平均分 80.5 | 上榜 4 天
+    "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+
+56. obra/superpowers | AI | Shell | 333.5k★ | 平均分 80.5 | 上榜 4 天
+    An agentic skills framework &amp; software development methodology that works.
+
+57. elementalsouls/Claude-BugHunter | AI | Python | 35.6k★ | 平均分 80.1 | 上榜 4 天
+    A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, pl
+
+58. toeverything/AFFiNE | 工具 | TypeScript | 82.4k★ | 平均分 75.9 | 上榜 4 天
+    There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source
+
+59. mjmirza/app-store-compliance | AI | Shell | 11.3k★ | 平均分 69.5 | 上榜 4 天
+    Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks,
+
+60. deepseek-ai/DeepInfer | AI | Python | 27.8k★ | 平均分 52.3 | 上榜 4 天
+    DeepInfer: High-performance, large-scale inference framework for DeepSeek models
+
+## 周榜 第 50 周 · 12/7 – 12/13
+
+区间 12/7 – 12/13 · 覆盖 1 天 · 60 项
+
+1. stablyai/orca | 工具 | TypeScript | 167.9k★ | 平均分 99.6 | 上榜 1 天
+    Orca 允许你使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+
+2. morluto/rea | AI | TypeScript | 494.1k★ | 平均分 93.7 | 上榜 1 天
+    对任何事物进行逆向工程，重新构想一切。RE 从应用程序行为到本机二进制文件的任何内容。不和谐：https://discord.gg/reatools
+
+3. mvanhorn/last30days-skill | AI | Python | 82.6k★ | 平均分 87.9 | 上榜 1 天
+    排名第一的Agent社交搜索引擎。AI Agent技能可研究 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15+ 来源中的任何主题。
+
+4. ChromeDevTools/chrome-devtools-mcp | AI | TypeScript | 62.5k★ | 平均分 87.3 | 上榜 1 天
+    用于编码Agent的 Chrome DevTools
+
+5. affaan-m/ECC | AI | JavaScript | 319.8k★ | 平均分 86.1 | 上榜 1 天
+    Agent利用性能优化系统。Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。
+
+6. Graphify-Labs/graphify | AI | Python | 158.8k★ | 平均分 85.7 | 上榜 1 天
+    将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：局部确定性 AST 解析，每条边都有解释，
+
+7. zhouxiaoka/autoclip | AI | Python | 23.5k★ | 平均分 85.6 | 上榜 1 天
+    一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+
+8. mattpocock/skills | AI | Shell | 343.2k★ | 平均分 84.9 | 上榜 1 天
+    真正工程师的技能。直接来自我的 .agents 目录。
+
+9. DietrichGebert/ponytail | AI | JavaScript | 207.5k★ | 平均分 84.8 | 上榜 1 天
+    让你的人工智能Agent像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。
+
+10. nextlevelbuilder/ui-ux-pro-max-skill | AI | Python | 161.4k★ | 平均分 83.2 | 上榜 1 天
+    一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。
+
+11. cathrynlavery/diagram-design | AI | HTML | 81.0k★ | 平均分 83.1 | 上榜 1 天
+    Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图设计。54 种图表类型。独立的 HTML + SVG。没有阴影。没有美人鱼污水。
+
+12. deepseek-ai/deepseek-harness | AI | TypeScript | 292.6k★ | 平均分 81.5 | 上榜 1 天
+    DeepSeek Harness：一切都是插件。
+
+13. firecrawl/firecrawl | AI | TypeScript | 218.5k★ | 平均分 80.2 | 上榜 1 天
+    Firecrawl 是让你的Agent变得更聪明的知识库底座。它将你的Agent连接到网络以及我们的图书馆 Alexandria。
+
+14. yt-dlp/yt-dlp | 工具 | Python | 214.1k★ | 平均分 76.5 | 上榜 1 天
+    功能丰富的命令行音频/视频下载器
+
+15. farion1231/cc-switch | AI | Rust | 160.1k★ | 平均分 73.2 | 上榜 1 天
+    一款跨平台桌面一体式助手，适用于 Claude Code、Codex、OpenCode、DeepSeek Harness 等。唯一官方网站：ccswitch.io
+
+16. unslothai/unsloth | AI | Python | 82.6k★ | 平均分 69.3 | 上榜 1 天
+    用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。
+
+17. anomalyco/opencode | AI | TypeScript | 231.9k★ | 平均分 68.8 | 上榜 1 天
+    开源编码Agent。
+
+18. harry0703/MoneyPrinterTurbo | 工具 | Python | 148.5k★ | 平均分 68.8 | 上榜 1 天
+    利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow
+
+19. avelino/awesome-go | 资源 | Go | 198.6k★ | 平均分 68.2 | 上榜 1 天
+    精选的精彩 Go 框架、库和软件列表
+
+20. github/spec-kit | AI | Python | 154.7k★ | 平均分 68.2 | 上榜 1 天
+    帮助你开始使用 SDD 或任何其他流程的工具包！
+
+21. thesysdev/openui | AI | TypeScript | 21.8k★ | 平均分 67.4 | 上榜 1 天
+    生成式 UI 的开放标准
+
+22. clash-verge-rev/clash-verge-rev | DevOps | TypeScript | 163.3k★ | 平均分 65.6 | 上榜 1 天
+    基于 Tauri 的现代 GUI 客户端，设计用于在 Windows、macOS 和 Linux 中运行，以提供定制的Agent体验
+
+23. public-apis/public-apis | 后端 | Python | 503.8k★ | 平均分 65.1 | 上榜 1 天
+    免费 API 集合列表
+
+24. Comfy-Org/ComfyUI | AI | Python | 150.6k★ | 平均分 64.6 | 上榜 1 天
+    最强大的模块化扩散模型 GUI、API 和带有图形/节点接口的后端。世界上最快的本地推理引擎。
+
+25. ollama/ollama | AI | Go | 189.7k★ | 平均分 61.7 | 上榜 1 天
+    启动并运行 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型。
+
+26. microsoft/markitdown | AI | Python | 200.5k★ | 平均分 60.8 | 上榜 1 天
+    用于将文件和 Office 文档转换为 Markdown 的 Python 工具。
+
+27. VoltAgent/awesome-design-md | 资源 | 137.8k★ | 平均分 59.7 | 上榜 1 天
+    流行品牌设计系统的 DESIGN.md 文件分析集合。将一个项目放入你的项目中，让编码Agent生成匹配的 UI。
+
+28. msitarzewski/agency-agents | AI | Shell | 173.8k★ | 平均分 58.1 | 上榜 1 天
+    触手可及的完整人工智能机构 - 从前端向导到 Reddit 社区忍者，从奇思妙想的注入者到现实检查者。每个Agent都是具有个性、流程和经过验证的交付能力的专业专家
+
+29. bitcoin/bitcoin | 其他 | C++ | 92.2k★ | 平均分 57.1 | 上榜 1 天
+    比特币核心集成/暂存树
+
+30. jundot/omlx | AI | Python | 25.2k★ | 平均分 56.2 | 上榜 1 天
+    LLM 推理服务器，具有适用于 Apple Silicon 的连续批处理和 SSD 缓存 - 从 macOS 菜单栏进行管理
+
+31. Shubhamsaboo/awesome-llm-apps | AI | Python | 147.4k★ | 平均分 55.6 | 上榜 1 天
+    100 多个 AI Agent、Agent技能和 RAG 应用程序 - 免费且开源。
+
+32. openclaw/openclaw | 其他 | TypeScript | 395.9k★ | 平均分 53.8 | 上榜 1 天
+    真正做事的人工智能。任何操作系统。任何平台。龙虾方式。
+
+33. Genymobile/scrcpy | 其他 | C | 156.9k★ | 平均分 53.1 | 上榜 1 天
+    显示和控制你的 Android 设备
+
+34. massgravel/Microsoft-Activation-Scripts | 其他 | Batchfile | 202.6k★ | 平均分 52.6 | 上榜 1 天
+    开源 Windows 和 Office 激活器，具有 HWID、Ohook、TSforge 和在线 KMS 激活方法，以及高级故障排除功能。
+
+35. huggingface/transformers | AI | Python | 169.8k★ | 平均分 49.1 | 上榜 1 天
+    Transformers：文本、视觉、音频和多模态模型中最先进的机器学习模型的模型定义框架，用于推理和训练。
+
+36. microsoft/vscode | 工具 | TypeScript | 195.6k★ | 平均分 47.2 | 上榜 1 天
+    视觉工作室代码
+
+37. anthropics/formal-math | 其他 | Lean | 2.3k★ | 平均分 46.7 | 上榜 1 天
+
+38. EbookFoundation/free-programming-books | 资源 | Python | 403.5k★ | 平均分 44.1 | 上榜 1 天
+    ：书籍：免费提供的编程书籍
+
+39. langchain-ai/langchain | AI | Python | 150.6k★ | 平均分 44.1 | 上榜 1 天
+    Agent工程平台。
+
+40. langflow-ai/langflow | AI | Python | 157.2k★ | 平均分 41.7 | 上榜 1 天
+    Langflow 是用于构建和部署人工智能驱动的Agent和工作流程的强大工具。
+
+41. flutter/flutter | 其他 | Dart | 181.7k★ | 平均分 41.6 | 上榜 1 天
+    Flutter 让你可以轻松快速地为移动设备及其他领域构建精美的应用程序
+
+42. ossu/computer-science | 资源 | HTML | 212.4k★ | 平均分 40.9 | 上榜 1 天
+    计算机科学免费自学教育之路！
+
+43. practical-tutorials/project-based-learning | 资源 | Python | 291.2k★ | 平均分 40.0 | 上榜 1 天
+    基于项目的教程精选列表
+
+44. freeCodeCamp/freeCodeCamp | 前端 | TypeScript | 460.1k★ | 平均分 37.3 | 上榜 1 天
+    freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。
+
+45. ohmyzsh/ohmyzsh | 工具 | Shell | 191.2k★ | 平均分 34.7 | 上榜 1 天
+    一个令人愉快的、社区驱动的框架，用于管理你的 zsh 配置。由 2,600 多名贡献者构建，拥有数百个插件（git、rails、laravel、node、python、docker、kubectl、aws 等）和主题
+
+46. twbs/bootstrap | 前端 | JavaScript | 175.2k★ | 平均分 33.8 | 上榜 1 天
+    最流行的 HTML、CSS 和 JavaScript 框架，用于在 Web 上开发响应式、移动优先的项目。
+
+47. tensorflow/tensorflow | 资源 | C++ | 201.5k★ | 平均分 33.2 | 上榜 1 天
+    适合所有人的开源机器学习框架
+
+48. react/react | 前端 | JavaScript | 252.5k★ | 平均分 32.9 | 上榜 1 天
+    Web 和本机用户界面的库。
+
+49. TheAlgorithms/Python | 资源 | Python | 226.7k★ | 平均分 29.3 | 上榜 1 天
+    所有算法均用Python实现
+
+50. prettier/prettier | 前端 | JavaScript | 52.8k★ | 平均分 28.5 | 上榜 1 天
+    Prettier 是一个固执己见的代码格式化程序。
+
+51. github/gitignore | 资源 | 176.6k★ | 平均分 28.0 | 上榜 1 天
+    有用的 .gitignore 模板集合
+
+52. ruvnet/ruflo | AI | TypeScript | 83.6k★ | 平均分 28.0 | 上榜 1 天
+    原来的特工马具。部署智能多人群体、协调自主工作流程并构建对话式人工智能系统。具有自适应记忆、自学习智能、联邦、矢量 RAG 集成等特点
+
+53. Snailclimb/JavaGuide | AI | JavaScript | 159.8k★ | 平均分 27.5 | 上榜 1 天
+    后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发
+
+54. andrewyng/openworker | 其他 | Python | 22.4k★ | 平均分 26.9 | 上榜 1 天
+
+55. jesdga95/basalt | AI | C++ | 4.8k★ | 平均分 25.9 | 上榜 1 天
+    针对 NVIDIA Blackwell 优化的本地推理引擎
+
+56. magnitudedev/magnitude | AI | Rust | 13.8k★ | 平均分 25.2 | 上榜 1 天
+    开源推理引擎，可将模型分布在 GPU、RAM 和 SSD 上，以便它们可以在日常 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。
+
+57. jackwener/OpenCLI | 工具 | JavaScript | 33.0k★ | 平均分 24.1 | 上榜 1 天
+    让任何网站成为你的 CLI 并为 AI Agent（Claude Code、Cursor、MCP）自动化你登录的 Chrome。170 多个内置站点适配器 + 通用浏览器原语。
+
+58. rancher/rancher | DevOps | Go | 26.3k★ | 平均分 22.6 | 上榜 1 天
+    完整的容器管理平台
+
+59. ultraworkers/claw-code | AI | Rust | 194.6k★ | 平均分 22.0 | 上榜 1 天
+    一个由Agent管理的博物馆展览，使用 Rust 和 Gajae-Code / LazyCodex 构建 - 无需人工干预即可开发和维护。
+
+60. grafana/loki | DevOps | Go | 29.6k★ | 平均分 21.7 | 上榜 1 天
+    就像普罗米修斯一样，但是用于日志。
+
+## 每日精选 2026-12-09
+
+10 项
+
+1. stablyai/orca | 工具 | TypeScript | 167.9k★ | 精选分 99.8
+    Orca 允许你使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。
+    入选理由：今日新增 9.0k 星，全场最快
+
+2. morluto/rea | AI | TypeScript | 494.1k★ | 精选分 97.5
+    对任何事物进行逆向工程，重新构想一切。RE 从应用程序行为到本机二进制文件的任何内容。不和谐：https://discord.gg/reatools
+    入选理由：90 天发了 19 个版本，迭代最勤
+
+3. ChromeDevTools/chrome-devtools-mcp | AI | TypeScript | 62.5k★ | 精选分 94.9
+    用于编码Agent的 Chrome DevTools
+    入选理由：近 30 天 205 次提交，维护活跃
+
+4. Graphify-Labs/graphify | AI | Python | 158.8k★ | 精选分 94.3
+    将任何代码库及其文档、SQL 架构、配置和 PDF 转换为可查询的知识图。Claude Code、Cursor、Codex 和 Gemini CLI 的 /graphify 技能：局部确定性 AST 解析，每条边都有解释，
+    入选理由：90 天发了 20 个版本，迭代最勤
+
+5. zhouxiaoka/autoclip | AI | Python | 23.5k★ | 精选分 94.2
+    一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
+    入选理由：90 天发了 20 个版本，迭代最勤
+
+6. yt-dlp/yt-dlp | 工具 | Python | 214.1k★ | 精选分 90.6
+    功能丰富的命令行音频/视频下载器
+    入选理由：近 30 天 93 次提交，维护活跃
+
+7. unslothai/unsloth | AI | Python | 82.6k★ | 精选分 87.7
+    用于运行和训练法学硕士和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。
+    入选理由：90 天发了 20 个版本，迭代最勤
+
+8. harry0703/MoneyPrinterTurbo | 工具 | Python | 148.5k★ | 精选分 87.5
+    利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow
+    入选理由：近 30 天 78 次提交，维护活跃
+
+9. github/spec-kit | AI | Python | 154.7k★ | 精选分 87.3
+    帮助你开始使用 SDD 或任何其他流程的工具包！
+    入选理由：90 天发了 20 个版本，迭代最勤
+
+10. affaan-m/ECC | AI | JavaScript | 319.8k★ | 精选分 86.4
+    Agent利用性能优化系统。Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。
+    入选理由：近 30 天 368 次提交，维护活跃
+
+## 专题：飞书 / Lark 生态
+
+40 项
+
+1. larksuite/cli | Go | 18.3k★
+    飞书 CLI tool
+
+2. larksuite/meegle-cli | Go | 268★
+    Meegle 的命令行工具（Lark 项目）。从你的终端管理工作项目、计划和数据——无需浏览器。
+
+3. larksuite/openclaw-lark | TypeScript | 2.4k★
+    飞书官方出品的 OpenClaw 飞书
+
+4. larksuite/oapi-sdk-python | Python | 577★
+    Larksuite开发接口SDK
+
+5. larksuite/oapi-sdk-java | Java | 314★
+
+6. larksuite/node-sdk | TypeScript | 300★
+    larksuite为nodejs开放sdk
+
+7. larksuite/lark-openapi-mcp | TypeScript | 884★
+    官方 OpenAPI MCP
+
+8. larksuite/oapi-sdk-go | Go | 628★
+    golang 的 larksuite oapi sdk
+
+9. riba2534/feishu-cli | Go | 1.5k★
+    是一个功能完整的飞书开放平台命令行工具。它将飞书文档、知识库、电子表格、消息、日历、任务等操作封装为简洁的命令行接口，核心能力是 Markdown 飞书文档双向无损转换。
+
+10. larksuite/botframework-go | Go | 106★
+    [ 已废弃 ] 请使用oapi-sdk-go
+
+11. leemysw/feishu-docx | Python | 279★
+    飞书/Lark Docs、Sheet、Bitable <-> Markdown | AI Agent友好的知识库导出器和编写器，支持 OAuth 2.0、CLI、TUI 和 Claude 技能 - 飞书文档 <写入/导出> Markdown | AI Agent友好型导出-读取工具
+
+12. modelzen/feishu-codex-bridge | TypeScript | 109★
+    把 codex/claude 接入飞书
+
+13. ConnectAI-E/feishu-openai | Go | 5.6k★
+    飞一般的工作体验 语音对话、角色扮演、多话题讨论、图片创作、表格分析、文档导出
+
+14. adamcavendish/larksuite-oapi-sdk-rs | Rust | 13★
+    适用于 Lark / 飞书开放平台 API、机器人、事件、WebSocket 和互动卡片的 Rust SDK。
+
+15. foxzool/openlark | Rust | 115★
+    飞书开放平台的非官方 Rust SDK，支持自定义机器人、长连接机器人、云文档、飞书卡片、消息、群组等 API 调用。
+
+16. Wsine/feishu2md | Go | 2.2k★
+    一键命令下载飞书文档为 Markdown（寻找维护者）
+
+17. cso1z/Feishu-MCP | TypeScript | 753★
+    两种使用方式，可无缝集成 Cursor、Claude Code、Cline 等 AI 编码工具
+
+18. AlexAnys/openclaw-feishu | TypeScript | 685★
+    更新飞书cli调用指南，增加 API 耗尽根因排查、Lark Webhook 内网穿透方案）
+
+19. mengxiangsama/feishu-codex-bot | JavaScript | 101★
+    飞书机器人接入本机 Codex CLI。
+
+20. aliuda/orca-lark-bot | TypeScript | 7★
+    Orca 插件通过 WebSocket 长连接和侧边栏面板将飞书/Lark 机器人与 Orca 机器人桥接
+
+21. Leochens/feishu-bot-chat-plugin | JavaScript | 152★
+    OpenClaw 插件，用于飞书群聊中的 bot-to-bot @ 通信
+
+22. ybh-ybh/know-where | Python | 103★
+    知归是一个面向个人使用的 AI 知识归档工具。把内容链接（微信公众号、稀土掘金、GitHub、小红书、抖音、B站）发送给飞书机器人，知归会自动完成内容提取、AI 分类与总结，并将结果沉淀到飞书多维表格中。Send WeChat Article
+
+23. AX1202/ax-feishu-bridge | TypeScript | 60★
+    机器人桥接，同时支持 Pi 和 DeepSeek Harness（DSH）双平台，随时随地远程与你的编程助手对话
+
+24. eternalfree/feishu-doc-export | C# | 862★
+    飞书文档导出服务
+
+25. zarazhangrui/beautiful-feishu-whiteboard | Shell | 808★
+    35 种精心设计的调色板样式，用于构建美观、可编辑的飞书/Lark（飞书）白板。Agent技能。
+
+26. AlexAnys/feishu-openclaw | JavaScript | 315★
+    稳定免安装、共需5 分钟，2
+
+27. longbridge/feishu-pages | TypeScript | 304★
+    将飞书维基生成 Markdown 以便与静态页面生成器一起使用。
+
+28. go-lark/lark | Go | 248★
+    简单易用的飞书、飞书开放平台 SDK（仅限即时通讯 API）
+
+29. bingsanyu/feishu_minutes | Python | 144★
+    字幕 语音转文字 飞书爬虫
+
+30. Blackman99/agent-feishu-channel | TypeScript | 48★
+    将 Claude Code/Codex 会话桥接至飞书 (Lark) 机器人
+
+31. PlutoKeating/dsh-lark-bot | TypeScript | 45★
+    扫码即用：流式卡片、项目工作区、并行任务、多角色 Agent、跨会话通知、对话内模型
+
+32. bestony/n8n-nodes-lark-webhook | TypeScript | 19★
+    它可以让你在 n8n 工作流程中使用 Lark Custom Bot。
+
+33. kylin1020/opencode-feishu-bot | TypeScript | 14★
+
+34. corelli359/openclaw-feishu-botgroup | JavaScript | 9★
+    当你用飞书玩儿openclaw时，帮你的bot宝子们实现在群中互撩。
+
+35. yyyyyyuanfei/feishu-bot | Python | 8★
+    飞书（原飞书）交互SDK
+
+36. cccchuck/feishu-bot | TypeScript | 8★
+
+37. joewongjc/feishu-claude-code | Python | 167★
+    通过 WebSocket 将 Claude Code CLI 与飞书/Lark 桥接。飞书×Claude Code实时对话。
+
+38. fastwego/feishu | Go | 163★
+    [飞书] Golang编写的快速飞书开发sdk
+
+39. rawchen/feishu-bot | Java | 157★
+    私聊ChatGPT机器人
+
+40. Mr-KID-github/Dify-FeiShu-bot | Python | 154★
+    开发ing，将Dify接入飞书机器人
+
+## 专题：AI 自媒体自动化
+
+40 项
+
+1. yt-dlp/yt-dlp | Python | 213.3k★
+    支持上千个站点的命令行下载器，短剧/合集/播放列表都能整批拉，社区维护最活跃
+
+2. n8n-io/n8n | TypeScript | 213.2k★
+    可视化工作流引擎，把下载→剪辑→发布串成自动化流水线
+
+3. harry0703/MoneyPrinterTurbo | Python | 147.8k★
+    给一个主题自动出短视频：写文案、配音、配图、合成一条龙
+
+4. browser-use/browser-use | Python | 122.9k★
+    让 AI 直接操作浏览器，处理需要登录、要点击的后台
+
+5. microsoft/playwright | TypeScript | 101.9k★
+    浏览器自动化底座，自己写脚本时最稳的选择
+
+6. DIYgod/RSSHub | TypeScript | 47.6k★
+    把几乎任何站点变成 RSS，做垂直领域选题订阅
+
+7. gitroomhq/postiz-app | TypeScript | 43.2k★
+    开源自托管的多平台内容排期与发布，替代 Buffer
+
+8. PostHog/posthog | Python | 41.4k★
+    落地页转化分析，能看投放带来的实际行为
+
+9. Skyvern-AI/skyvern | Python | 23.6k★
+    LLM 驱动的网页操作自动化，适合多平台后台的重复操作
+
+10. zhouxiaoka/autoclip | Python | 22.4k★
+    一个链接直接出片，把长播客/访谈切成短视频并生成字幕封面
+
+11. Evil0ctal/Douyin_TikTok_Download_API | Python | 21.8k★
+    抖音/TikTok 去水印解析接口，可批量取视频与元数据
+
+12. modelscope/FunASR | Python | 21.2k★
+    工业级语音识别，中文长音频转写比 whisper 稳
+
+13. comfyanonymous/ComfyUI | Python | 150.2k★
+    节点式生成工作流，批量出图出片的调度中心
+
+14. rany2/edge-tts | Python | 12.7k★
+    微软 Edge 语音合成接口，免费出中文配音，短视频口播常用
+
+15. mautic/mautic | PHP | 11.2k★
+    开源营销自动化，邮件、落地页、线索培育一体
+
+16. ourongxing/newsnow | TypeScript | 22.7k★
+    多源实时新闻聚合，干净的自托管界面
+
+17. FFmpeg/FFmpeg | C | 69.0k★
+    所有视频处理的底座：剪切、拼接、转码、抽帧、加水印，自动化流程绕不开它
+
+18. chidiwilliams/buzz | Python | 23.3k★
+    桌面版字幕工具，不写代码也能转写与翻译
+
+19. WyattBlue/auto-editor | Nim | 6.3k★
+    自动去掉静音与停顿，长视频压成短视频的第一道工序
+
+20. mltframework/shotcut | C++ | 15.9k★
+    开源非线性剪辑软件，复杂拼接需要手工介入时用
+
+21. mikf/gallery-dl | Python | 20.8k★
+    图片与图文素材批量下载，封面、图集、番外都能抓
+
+22. sansan0/TrendRadar | TypeScript | 64.1k★
+    全网热点聚合与监控，选题的第一个入口
+
+23. SYSTRAN/faster-whisper | Python | 27.3k★
+    whisper 的加速实现，同样精度下快数倍，批处理必选
+
+24. m-bain/whisperX | Python | 26.5k★
+    带词级时间戳与说话人分离，做精准卡点字幕用这个
+
+25. openai/whisper | Python | 114.3k★
+    语音转文字的基准模型，字幕自动化的起点
+
+26. dreammis/social-auto-upload | Python | 17.3k★
+    抖音/小红书/视频号/B站 自动上传，多账号矩阵的核心工具
+
+27. revive-adserver/revive-adserver | PHP | 1.5k★
+    自建广告服务器，管理自有站点的广告位与投放
+
+28. AutomaApp/automa | Vue | 21.7k★
+    浏览器里的可视化自动化，不会写代码也能点出一套流程
+
+29. modelscope/FunClip | Python | 6.7k★
+    按台词文本剪视频，说哪句剪哪段，适合做金句切片
+
+30. JoeanAmier/TikTokDownloader | JavaScript | 17.9k★
+    另一套抖音采集实现，接口失效时的备用方案
+
+31. soimort/you-get | Python | 56.8k★
+    老牌通用下载器，国内平台支持较全，适合做兜底
+
+32. Zulko/moviepy | Python | 15.3k★
+    Python 调 FFmpeg 的库，写脚本批量剪片比手拼命令快
+
+33. justjavac/weibo-trending-hot-search | TypeScript | 804★
+    微博热搜历史记录，看话题生命周期
+
+34. RVC-Project/Retrieval-based-Voice-Conversion-WebUI | Python | 39.5k★
+    声音转换，把配音换成指定音色
+
+35. iawia002/lux | Go | 31.9k★
+    Go 写的下载器，单文件二进制，适合塞进自动化流水线
+
+36. FunAudioLLM/CosyVoice | Python | 24.7k★
+    多语言语音克隆与合成，音色可控
+
+37. YaoFANGUK/video-subtitle-extractor | Python | 9.8k★
+    硬字幕提取，把画面里烧进去的字抠出来
+
+38. nilaoda/N_m3u8DL-RE | C# | 9.2k★
+    HLS/m3u8 分片下载与合并，处理长视频合集的关键工具
+
+39. prebid/prebid-server | Go | 596★
+    开源头部竞价服务端，正规程序化广告的技术底座
+
+40. GuijiAI/HeyGem.ai | C | 16.6k★
+    开源数字人，形象与声音都可定制
+
+## 专题：前端 3D 交互官网
+
+36 项
+
+1. mrdoob/three.js | JavaScript | 120.9k★
+    网页 3D 的事实标准，绝大多数 3D 官网底层都是它；生态最大，遇问题一定能搜到答案
+
+2. playcanvas/engine | JavaScript | 17.5k★
+    轻量 3D 引擎，主打移动端性能，包体积比 three 小
+
+3. locomotivemtl/locomotive-scroll | TypeScript | 8.9k★
+    滚动视差老牌方案，自带 parallax 与滚动锁定
+
+4. BabylonJS/Babylon.js | TypeScript | 26.6k★
+    微软企业级 3D 引擎，自带物理、材质、编辑器，做复杂场景比 three 省事
+
+5. darkroomengineering/lenis | TypeScript | 17.8k★
+    平滑滚动库，让滚轮有阻尼感，几乎每个 Awwwards 站点都在用
+
+6. juliangarnier/anime | JavaScript | 75.7k★
+    轻量动画库，时间轴控制精确，适合做分镜式入场
+
+7. motiondivision/motion | TypeScript | 36.3k★
+    前身 Framer Motion，React 生态最顺手的动画库，layout 动画很强
+
+8. pmndrs/react-three-fiber | TypeScript | 34.3k★
+    用 React 声明式写 three.js，组件化组织场景，React 栈首选
+
+9. pmndrs/drei | JavaScript | 10.3k★
+    r3f 的组件库，相机、环境光、模型加载、辅助工具全在这一套里，几乎必装
+
+10. google/model-viewer | TypeScript | 8.4k★
+    Google 出的 3D 展示组件，一行标签嵌入产品模型，电商标配
+
+11. pmndrs/zustand | TypeScript | 59.2k★
+    场景状态管理，相机位置、选中物体、加载进度都放这里
+
+12. zeux/meshoptimizer | C++ | 9.5k★
+    网格优化：顶点重排、简化、压缩，比 draco 更适合做 LOD
+
+13. Tresjs/tres | Vue | 3.8k★
+    Vue 3 版的 r3f：用 Vue 组件写 three.js 场景，Vue 栈做 3D 官网的首选
+
+14. BabylonJS/Editor | TypeScript | 1.1k★
+    Babylon 官方场景编辑器，拖拽搭场景
+
+15. threlte/threlte | Svelte | 3.4k★
+    Svelte 版 three.js 渲染器，语法最接近原生 three
+
+16. greensock/GSAP | JavaScript | 32.2k★
+    动效行业标准，ScrollTrigger 能把滚动位置映射成 3D 相机运动，3D 官网的核心手法
+
+17. pmndrs/maath | TypeScript | 1.4k★
+    3D 数学工具集：缓动、随机分布、几何体生成，省掉手写数学
+
+18. theatre-js/theatre | TypeScript | 13.3k★
+    动效编辑器，可视化调 3D 动画关键帧并导出代码
+
+19. vanruesc/postprocessing | JavaScript | 3.1k★
+    独立的 WebGL 后处理库，效果比 three 自带 examples 更全
+
+20. pmndrs/react-postprocessing | TypeScript | 2.0k★
+    r3f 的后处理封装：泛光、景深、色差，官网质感全靠这个
+
+21. donmccurdy/glTF-Transform | TypeScript | 2.1k★
+    GLTF 的 CLI 工具箱：压缩、合并、优化、校验，上线前的必经一步
+
+22. google/draco | C++ | 7.6k★
+    几何压缩，模型体积能小 90%，three 与 model-viewer 都内置支持
+
+23. pmndrs/gltfjsx | JavaScript | 5.9k★
+    把 GLTF 模型转成 React 组件，模型节点变成可操作的 JSX
+
+24. spite/THREE.MeshLine | JavaScript | 2.4k★
+    粗细可控的线条，做轨迹、光束效果
+
+25. patriciogonzalezvivo/glslCanvas | JavaScript | 2.3k★
+    在页面里直接跑 fragment shader，做背景动效最快的方式
+
+26. stackgl/glslify | JavaScript | 2.3k★
+    GLSL 的模块化工具，把着色器拆成可复用片段
+
+27. pmndrs/use-gesture | TypeScript | 9.6k★
+    手势与拖拽识别，做 3D 旋转、缩放交互的底层
+
+28. vasturiano/three-globe | JavaScript | 1.7k★
+    3D 地球，做全球化业务展示、航线可视化
+
+29. vasturiano/3d-force-graph | HTML | 6.6k★
+    3D 力导向关系图，做知识图谱、组织关系展示开箱即用
+
+30. studio-freight/hamo | TypeScript | 322★
+    React hooks 版动画工具集，和 lenis 同一团队
+
+31. pmndrs/leva | TypeScript | 6.3k★
+    在页面上生成调参面板，调 3D 参数不用改代码重编译
+
+32. ashima/webgl-noise | C++ | 3.0k★
+    经典噪声函数实现，做流体、烟雾、地形的基础
+
+33. pmndrs/react-three-rapier | TypeScript | 2.2k★
+    物理引擎绑定，做碰撞、重力、刚体交互不用自己写
+
+34. KhronosGroup/glTF-Validator | Dart | 493★
+    在线校验 GLTF 是否合规，模型加载失败时先用它查
+
+35. Tresjs/nuxt | Vue | 273★
+    TresJS 的 Nuxt 模块，自动导入组件与配置 SSR 处理
+
+36. pmndrs/react-three-editor | TypeScript | 641★
+    在页面上直接编辑 r3f 场景，改完导出 JSX
+
+## 专题：DSH 插件生态
+
+36 项
+
+1. deepseek-ai/deepseek-harness | TypeScript | 293.7k★
+    DSH 宿主本体。「万物皆插件」——连界面、模型接入、记忆都走插件机制
+
+2. Ebony-Vinyl/dsh-our-free-model | JavaScript | 97.5k★
+    装上即可用一批模型，不登录、不填 API Key
+
+3. anywhere-labs/dsh-desktop | TypeScript | 37.6k★
+    现代桌面端方案，桌面本身也做成插件，可按需替换
+
+4. kingcharleslzy-ai/dsh-purge | JavaScript | 17.3k★
+    社区维护版：宿主兼容、状态诊断、提示词净化
+
+5. dsh-market/dsh-market | TypeScript | 14.6k★
+    DSH 内的插件市场：浏览、搜索、一键安装
+
+6. zhu1090093659/dsh-web | TypeScript | 10.8k★
+    Web 插件聚合生态，通过创意工坊分发界面插件
+
+7. elysia395/dsh-wallpaper-engine | JavaScript | 9.4k★
+    把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面
+
+8. ccch1mneyyy/dsh-TUI | TypeScript | 8.9k★
+    官方推荐的 TUI 插件，性能优先的全键盘操作界面
+
+9. dataelement/dsh-desktop | JavaScript | 20.4k★
+    另一套桌面版实现，重开箱体验
+
+10. ccch1mneyyy/dsh-Go | Dart | 48.1k★
+    把 DSH 装进手机：本机运行，也能反向遥控电脑
+
+11. awesome-dsh-plugin/awesome-dsh-plugin | JavaScript | 26.6k★
+    插件生态索引，找插件从这份清单开始翻
+
+12. T-Auto/dsh-ops | JavaScript | 6.2k★
+    底层运维工具箱，跑批量操作与修复
+
+13. bowenliang123/dsh-context | TypeScript | 5.8k★
+    上下文洞察插件，官方推荐，看 token 花在哪
+
+14. omdsh-dev/DSH-better-sidebar | TypeScript | 5.5k★
+    开放式侧边栏底座：文件编辑、终端、侧边对话、Git、子代理都能塞进去
+
+15. liguobao/ds-harness-remote | TypeScript | 4.5k★
+    基于插件机制的远程访问，P2P + 端到端加密
+
+16. xmanrui/dsh-im | JavaScript | 4.1k★
+    扫码或填凭据把 IM 机器人接入 DSH：飞书、微信、钉钉、企业微信、QQ、Slack
+
+17. dingminhua/dsh-connect-workbuddy | TypeScript | 2.5k★
+    把本地已登录的 WorkBuddy 模型接到 DSH 里用
+
+18. shanliuling/dsh-image-gen | TypeScript | 2.1k★
+    对话内生成/编辑/对比图像，内置提示词库，支持 ComfyUI
+
+19. DDDMUC/dsh-free-search | JavaScript | 2.0k★
+    免费联网搜索服务商，没有 API Key 也能用
+
+20. kunkundi/crossdesk | C++ | 13.5k★
+    跨平台远程桌面，带 Web 客户端，可当 DSH 的远程操作面板
+
+21. Fei-Craft/DS-Bot | JavaScript | 10.3k★
+    一组长驻 bot，按角色分工协作
+
+22. liustack/modlens | TypeScript | 5.2k★
+    DSH 的第一个视觉插件，让 agent 能看图
+
+23. helloHub1212/dsh-windows-mcp | JavaScript | 3.6k★
+    Windows 桌面自动化：让 agent 直接操作 GUI
+
+24. shaobeichen/dsh-pocket | JavaScript | 3.3k★
+    电脑跑 dsh web，手机扫码即同步访问（局域网 + 公网）
+
+25. NanmiCoder/dsh-agent-teams | JavaScript | 3.3k★
+    Agent Teams 多智能体协作插件，多个 agent 分工
+
+26. flizzywine/dsh-tavern | JavaScript | 2.0k★
+    基于 DSH 的 Agent 酒馆，兼容 SillyTavern 人物卡
+
+27. PC2005-cloud/dsh-pet | TypeScript | 7.2k★
+    桌面宠物，一行命令装好，支持多开与 DIY 素材
+
+28. dsh-tauri/deepseek-harness-desktop | Rust | 3.8k★
+    Tauri 打包的轻量桌面版，免环境配置
+
+29. Small-tailqwq/dsh-deep-whale | TypeScript | 3.2k★
+    鲸鱼娘主题皮肤系列
+
+30. sixtysevenlf/dsh-blender-plugin | Python | 2.5k★
+    DSH × Blender 直连，15 个模型工具驱动 3D 视口
+
+31. deepseek-ai/dsh-superagent-prototype | TypeScript | 25.4k★
+    官方多智能体原型，探索更自主的 agent 结构
+
+32. woniuniuniu/dsh-media-desk | JavaScript | 1.9k★
+    自媒体工作台：记灵感 → 生成脚本、封面、配图、分镜
+
+33. DSH-APP/DSHA | Java | 3.9k★
+    免 root 免 Termux，在安卓上跑完整 Ubuntu + DSH
+
+34. MeteorNOX/DeepSeek-Balance-Whale-Widget | JavaScript | 7.6k★
+    右下角小挂件，实时盯 DeepSeek 账户余额
+
+35. yjh051108/dsh-routing-suite | JavaScript | 7.0k★
+    路由套件：注入器 + 标准路由器，管多模型分流
+
+36. Derpyu520/qq-bridge | JavaScript | 3.7k★
+    QQ（OneBot v11）与 DSH 之间的桥
+
+## 专题：抖音 / TikTok 工具
+
+18 项
+
+1. zhouxiaoka/autoclip | Python | 23.9k★
+    一个链接一键出片：把长视频切成短视频，生成字幕封面与文案
+
+2. Evil0ctal/Douyin_TikTok_Download_API | Python | 21.9k★
+    自托管的数据采集与无水印下载 API，支持 MCP 调用，可批量取作品与元数据
+
+3. nexu-io/openmotion | TypeScript | 19.7k★
+    开源的 CapCut 替代，剪片与动效在浏览器里完成
+
+4. jiji262/douyin-downloader | Python | 12.8k★
+    单条与批量下载，命令行友好
+
+5. krillinai/OpenCreator | TypeScript | 15.1k★
+    视频翻译与配音，一句话把外语素材本地化
+
+6. dreammis/social-auto-upload | Python | 17.5k★
+    自动上传到抖音、小红书、视频号、TikTok、YouTube、B站，多账号矩阵核心
+
+7. putyy/res-downloader | Go | 21.9k★
+    多平台资源嗅探下载：视频号、抖音、快手、小红书、直播流、m3u8
+
+8. davidteather/TikTok-Api | Python | 6.8k★
+    Python 的非官方 TikTok API 封装，取视频与挑战数据
+
+9. JoeanAmier/TikTokDownloader | JavaScript | 18.1k★
+    抖音/TikTok 作品下载与数据采集，支持主页、喜欢、收藏维度
+
+10. RayVentura/ShortGPT | Python | 8.3k★
+    短视频自动化框架，脚本、素材、配音、合成一条链
+
+11. Semporia/TikTok-Unlock | JavaScript | 12.3k★
+    TikTok 免拔卡解锁，切换地区可用性
+
+12. zyronon/douyin | Vue | 11.6k★
+    Vue3 + Pinia 仿抖音，移动端交互的最佳实践参考
+
+13. ihmily/DouyinLiveRecorder | Python | 11.4k★
+    多平台直播录制值守，支持抖音、TikTok、快手、虎牙、斗鱼、B站、小红书
+
+14. wangshub/Douyin-Bot | Python | 9.7k★
+    抖音自动化操作的老牌项目，理解 App 自动化思路的入门样本
+
+15. Johnserf-Seed/TikTokDownload | Python | 8.9k★
+    去水印批量下载用户主页作品、图文、音频
+
+16. wbt5/real-url | Python | 7.8k★
+    58 个直播平台的真实流地址与弹幕解析，可喂给播放器
+
+17. ddean2009/MoneyPrinterPlus | Python | 7.4k★
+    批量生成短视频、自动混剪，并直接分发到多个平台
+
+18. isaackogan/TikTokLive | Python | 1.7k★
+    TikTok 直播间事件监听，取评论、礼物、在线人数
+
+## 专题：自动化聊天
+
+19 项
+
+1. langbot-app/LangBot | Python | 23.5k★
+    让 AI 在对话里干活，多平台机器人运行时
+
+2. AstrBotDevs/AstrBot | Python | 48.3k★
+    AI Agent 助手与开发框架，接入多平台聊天，插件化扩展
+
+3. wechaty/wechaty | TypeScript | 23.7k★
+    对话式 RPA SDK，一套代码接微信/WhatsApp/Telegram 等
+
+4. modelflare-ai/AnyModelBot | TypeScript | 5.4k★
+    本地优先的多模型聊天 bot，任何模型都能接
+
+5. nonebot/nonebot2 | Python | 7.8k★
+    Python 异步聊天机器人框架，跨平台、插件生态大
+
+6. alfredfrancis/ai-chatbot-framework | Python | 2.2k★
+    自托管的轻量 AI agent，快速搭客服
+
+7. wangrongding/wechat-bot | JavaScript | 11.6k★
+    多平台 IM AI Agent：Telegram、WhatsApp、Lark 等
+
+8. RasaHQ/rasa | Python | 21.4k★
+    机器学习驱动的对话系统框架，适合做任务型 bot
+
+9. fuergaosi233/wechat-chatgpt | TypeScript | 13.2k★
+    通过 wechaty 把 ChatGPT 接到微信
+
+10. nonebot/nonebot | Python | 2.2k★
+    基于 OneBot 标准的 QQ 机器人框架（初代）
+
+11. koishijs/koishi | TypeScript | 6.4k★
+    TypeScript 跨平台机器人框架，插件市场成熟
+
+12. AutumnWhj/ChatGPT-wechat-bot | TypeScript | 4.7k★
+    微信 ChatGPT 机器人的早期实现，思路清晰
+
+13. KimigaiiWuyi/GenshinUID | Python | 877★
+    跨 OneBot/QQ频道/微信/KOOK/Telegram 的功能型 bot
+
+14. GraiaProject/Ariadne | Python | 760★
+    声明式 Python QQ 机器人框架，基于 Mirai API HTTP
+
+15. codefuse-ai/codefuse-chatbot | Python | 1.3k★
+    面向软件研发全流程的智能助手，含知识库与工具调用
+
+16. whyiyhw/chatgpt-wechat | Go | 1.2k★
+    企业微信/微信的个人 LLM 助手与客服，支持 dify 工作流
+
+17. kx-Huang/ChatGPT-on-WeChat | TypeScript | 934★
+    两步部署 GPT-4o 到微信
+
+18. iuiaoin/wechat-gptbot | Python | 613★
+    低风险的微信 ChatGPT 机器人，稳定性优先
+
+19. lich0821/WeChatFerry | C++ | 6.8k★
+    微信 Hook 机器人，可接 DeepSeek/Gemini/ChatGPT 等模型
+
+## 专题：微信生态
+
+16 项
+
+1. doocs/md | TypeScript | 13.6k★
+    Markdown 转公众号 HTML 的编辑器，样式稳、粘进去不乱
+
+2. wechaty/wechaty | TypeScript | 23.7k★
+    对话式 RPA SDK，微信协议通过 puppet 适配
+
+3. binarywang/WxJava | Java | 33.2k★
+    Java 微信开发 SDK，覆盖支付、开放平台、小程序、企业微信、视频号、公众号
+
+4. yansongda/pay | PHP | 5.4k★
+    PHP 支付 SDK，支持支付宝/微信/抖音/银联
+
+5. qiye45/wechatDownload | HTML | 10.3k★
+    公众号文章批量下载，支持评论、合集，导出 html/md/pdf/docx
+
+6. JeffreySu/WeiXinMPSDK | C# | 8.9k★
+    C# 微信全平台 SDK（Senparc.Weixin），.NET 生态首选
+
+7. chyroc/WechatSogou | Python | 6.4k★
+    基于搜狗微信搜索的公众号爬虫接口
+
+8. wechat-article/wechat-article-exporter | TypeScript | 13.2k★
+    在线批量下载公众号文章，可导出阅读量与评论数据，无需部署
+
+9. rememberber/WePush | Java | 4.7k★
+    专注批量推送：公众号模板消息、小程序、客服消息、企业微信
+
+10. rachelos/we-mp-rss | Python | 5.4k★
+    公众号转 Markdown/PDF，定时更新订阅
+
+11. TonyChen56/WeChatRobot | C++ | 7.3k★
+    微信 Hook 与数据库解密，含公众号采集能力
+
+12. silenceper/wechat | Go | 5.3k★
+    Go 微信 SDK，简单易用，覆盖公众号与小程序
+
+13. offu/WeRoBot | Python | 4.7k★
+    Python 公众号开发框架，处理消息与事件回调
+
+14. isjiamu/gzh-design-skill | HTML | 4.6k★
+    把 Markdown 排成可直接粘进公众号的精制 HTML，含 6 套主题
+
+15. lyricat/wechat-format | JavaScript | 4.6k★
+    公众号排版编辑器，Markdown 一键转微信特制 HTML
+
+16. cooderl/wewe-rss | TypeScript | 9.6k★
+    把公众号变成 RSS，私有化部署，基于微信读书

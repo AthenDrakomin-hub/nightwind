@@ -1,0 +1,50 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Dataset",
+ "name": "YF 智能热榜 · 开源项目动量数据",
+ "description": "按动量（相对增速、加速度、发版频率、社区活跃）排序的 GitHub 开源项目榜单，含月榜、周榜、每日精选与垂直专题。",
+ "url": "https://yefeng.us.cc/",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "creator": {
+  "@type": "Organization",
+  "name": "YF 智能热榜"
+ },
+ "isAccessibleForFree": true,
+ "inLanguage": "zh-CN",
+ "keywords": [
+  "开源项目",
+  "GitHub 趋势",
+  "技术选型",
+  "AI 工程化"
+ ],
+ "temporalCoverage": "2026-11/..",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "momentum",
+   "description": "动量分 0-100"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "d1",
+   "description": "近 1 天 star 增量"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "commits_30d",
+   "description": "近 30 天提交数"
+  }
+ ],
+ "distribution": [
+  {
+   "@type": "DataDownload",
+   "contentUrl": "https://yefeng.us.cc/data/index.json",
+   "encodingFormat": "application/json"
+  },
+  {
+   "@type": "DataDownload",
+   "contentUrl": "https://yefeng.us.cc/data/weekly/2026-W50.json",
+   "encodingFormat": "application/json"
+  }
+ ]
+}

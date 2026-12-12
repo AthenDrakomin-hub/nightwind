@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<title>YF 智能热榜 · 开源项目追踪</title>
+<meta name="description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么、有多少人在用。按动量排序，可回看每日与每周榜。">
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#111111">
+<link rel="canonical" href="https://yefeng.us.cc/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="WebSite">
+<meta property="og:site_name" content="YF 智能热榜">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://yefeng.us.cc/">
+<meta property="og:title" content="YF 智能热榜 · 开源项目追踪">
+<meta property="og:description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么。">
+<meta property="og:image" content="https://yefeng.us.cc/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YF 智能热榜">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YF 智能热榜 · 开源项目追踪">
+<meta name="twitter:description" content="每天挑出正在起势的开源项目，一句话中文说清它是什么。">
+<meta name="twitter:image" content="https://yefeng.us.cc/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"YF 智能热榜","alternateName":"Open Source Radar","url":"https://yefeng.us.cc/","description":"每天挑出正在起势的开源项目，一句话中文说清它是什么、有多少人在用。按动量排序，可回看每日与每周榜。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"YF","logo":{"@type":"ImageObject","url":"https://yefeng.us.cc/og.png"}}}</script>
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="theme-color" content="#111111">
+<meta name="google-site-verification" content="A3pvKtjGRZVjPbUjmsC2OjGS6jTfxIMJlo7eY533lB8">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#111111">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/rss+xml" title="YF 智能热榜 RSS" href="feed.xml">
+<link rel="alternate" type="text/plain" title="llms.txt" href="https://yefeng.us.cc/llms.txt">
+</head>
+<body>
+
+<div class="shell">
+
+  <aside class="side">
+    <div class="side-brand">
+      <span class="brand-mark">YF</span>
+      <span class="brand-name">智能热榜</span>
+    </div>
+
+    <nav class="side-nav" aria-label="榜单">
+      <p class="side-label">月榜</p>
+      <ul id="monthList" class="side-list"></ul>
+      <p class="side-label">周榜</p>
+      <ul id="weekList" class="side-list"></ul>
+      <p class="side-label">每日精选 TOP10</p>
+      <ul id="dayList" class="side-list"></ul>
+      <p class="side-label">YF 专题</p>
+      <ul id="topicList" class="side-list"></ul>
+    </nav>
+
+    <div class="side-foot">
+      <a href="brand.html">品牌与引用</a>
+      <span id="sideUpdated">—</span>
+    </div>
+  </aside>
+
+  <main class="main">
+
+    <header class="main-head">
+      <p class="topic-kicker" id="kicker">周榜</p>
+      <h1 id="boardTitle">开源项目智能热榜</h1>
+      <p class="lede" id="lede">每天采集，每周成榜。周榜看谁在这一周里持续被需要，月榜看谁扛住了整个月。</p>
+      <p class="stats" id="stats">
+        <span>收录 <b id="total">—</b></span>
+        <span id="daysWrap">覆盖 <b id="days">—</b> 天</span>
+        <span id="relWrap" hidden>近 90 天发版 <b id="rel">—</b></span>
+        <span>更新于 <b id="at">—</b></span>
+      </p>
+      <p class="warn" id="accumNote" hidden></p>
+      <p class="archive-note" id="archiveNote" hidden></p>
+    </header>
+
+    <section class="board" id="board">
+      <div class="controls">
+        <div class="seg" role="tablist" aria-label="时间窗" id="winSeg">
+          <button role="tab" data-window="1" class="on">日增</button>
+          <button role="tab" data-window="7">周增</button>
+          <button role="tab" data-window="30">月增</button>
+        </div>
+                        <details class="seg-fold" id="catSeg">
+          <summary class="fold-toggle">
+            <span class="fold-label">分类</span><b id="catLabel">全部</b><i>▾</i>
+          </summary>
+          <div class="fold-body" id="catBody" role="tablist">
+            <button role="tab" data-cat="全部" class="on">全部</button>
+            <button role="tab" data-cat="AI">AI</button>
+            <button role="tab" data-cat="前端">前端</button>
+            <button role="tab" data-cat="后端">后端</button>
+            <button role="tab" data-cat="DevOps">DevOps</button>
+            <button role="tab" data-cat="工具">工具</button>
+            <button role="tab" data-cat="资源">资源</button>
+          </div>
+        </details>
+        <div class="seg seg-sort" role="tablist" aria-label="排序">
+          <button role="tab" data-sort="rank" class="on">榜次</button>
+          <button role="tab" data-sort="stars">星标</button>
+          <button role="tab" data-sort="delta">增量</button>
+        </div>
+        <input type="search" id="q" placeholder="搜项目 / 语言 / 关键词" aria-label="搜索">
+      </div>
+
+      <div class="thead" id="thead" aria-hidden="true"></div>
+      <ol class="list" id="list"></ol>
+      <p class="empty" id="empty" hidden>没有匹配的项目，换个关键词或分类试试。</p>
+    </section>
+
+    <section class="howto">
+      <p>周榜每周一更新，月榜每月 1 号更新；每日精选每天 10 个，选的是「质量 + 活跃」而不是单纯涨得快。</p>
+      <p>左侧可以回看任何一周、任何一月。点开任意一行看详情。</p>
+    </section>
+  </main>
+</div>
+
+<script src="radar.js" defer></script>
+</body>
+</html>

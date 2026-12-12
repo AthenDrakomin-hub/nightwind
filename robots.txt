@@ -1,0 +1,41 @@
+# YF 智能热榜 · https://yefeng.us.cc/
+# 开放抓取：这是公开数据榜单，欢迎搜索引擎与 AI 读取。
+
+User-agent: *
+Allow: /
+
+# AI 爬虫显式放行（含数据接口）
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://yefeng.us.cc/sitemap.xml
+
+# AI 读取入口（llmstxt.org 约定）
+# 站点结构与数据结构说明：https://yefeng.us.cc/llms.txt
+# 全量条目纯文本：https://yefeng.us.cc/llms-full.txt
+# 结构化数据：https://yefeng.us.cc/data/dataset.jsonld
+# RSS 增量：https://yefeng.us.cc/feed.xml
