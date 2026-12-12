@@ -67,13 +67,16 @@ jobs:
       - name: Publish data
         run: |
           set -euo pipefail
-          cp -r "$RUNNER_TEMP/src/site/data/." "$GITHUB_WORKSPACE/data/"
-          rm -f "$GITHUB_WORKSPACE/data/special/_candidates.json"
-          rm -rf "$GITHUB_WORKSPACE/data/archive"
           cd "$GITHUB_WORKSPACE"
           git config user.name "yf-radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git rm -r --cached data/archive -q 2>/dev/null || true
+          # 先对齐远程最新，再整目录覆盖数据，避免并行 run 的文件级冲突
+          git fetch origin main
+          git reset --hard origin/main
+          rm -rf data
+          mkdir -p data
+          cp -r "$RUNNER_TEMP/src/site/data/." data/
+          rm -f data/special/_candidates.json
           rm -rf data/archive
           git add -A data
           if git diff --cached --quiet; then
@@ -83,5 +86,4 @@ jobs:
           DAY=$(date -u +%Y-%m-%d)
           TOP=$(python -c "import json;d=json.load(open('data/radar.json',encoding='utf-8'));print(', '.join(x['full_name'] for x in d['items'][:3]))")
           git commit -m "data: ${DAY} · ${TOP}"
-          git pull --rebase origin main
-          git push
+          git push origin main
