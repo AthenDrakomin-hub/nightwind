@@ -1,0 +1,83 @@
+name: Radar build
+
+# 采集在公开仓库跑（Actions 免费无线额），源码从私有仓库克隆，不进本仓库。
+# 主榜每天更新；专题每周一重扫。
+
+on:
+  schedule:
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/radar.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout site repo
+        uses: actions/checkout@v4
+
+      - name: Fetch private source
+        run: |
+          set -euo pipefail
+          git clone --depth 1 \
+            "https://x-access-token:${{ secrets.SRC_PAT }}@github.com/AthenDrakomin-hub/github-weekly-research.git" "$RUNNER_TEMP/src"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Collect and score
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/src"
+          python scripts/yf_radar.py --outdir site/data --limit 100
+
+      - name: Rescan topics weekly
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          set -euo pipefail
+          DOW=$(date -u +%u)
+          echo "dow=$DOW event=$EVENT_NAME"
+          if [ "$DOW" != "1" ] && [ "$EVENT_NAME" != "workflow_dispatch" ]; then
+            echo "skip topic rescan"
+            exit 0
+          fi
+          cd "$RUNNER_TEMP/src"
+          python scripts/yf_special.py --limit 80 || echo "feishu failed"
+          python scripts/yf_media.py || echo "media failed"
+          python scripts/yf_web3d.py || echo "web3d failed"
+          python scripts/yf_dsh.py || echo "dsh failed"
+          python scripts/yf_topics_cn.py || echo "cn topics failed"
+          python scripts/yf_discover.py || echo "discover failed"
+          python scripts/rebuild_index.py
+
+      - name: Publish data
+        run: |
+          set -euo pipefail
+          cp -r "$RUNNER_TEMP/src/site/data/." "$GITHUB_WORKSPACE/data/"
+          rm -f "$GITHUB_WORKSPACE/data/special/_candidates.json"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "yf-radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "no data change"
+            exit 0
+          fi
+          DAY=$(date -u +%Y-%m-%d)
+          TOP=$(python -c "import json;d=json.load(open('data/radar.json',encoding='utf-8'));print(', '.join(x['full_name'] for x in d['items'][:3]))")
+          git commit -m "data: ${DAY} · ${TOP}"
+          git push
