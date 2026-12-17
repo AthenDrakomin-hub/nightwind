@@ -1,6 +1,6 @@
 # YF 智能热榜 · 全量条目
 
-生成时间：2026-12-12T19:20:52+08:00
+生成时间：2026-12-17T09:02:15+08:00
 来源：https://yefeng.us.cc/
 
 ## 月榜 2026 年 12 月
@@ -1052,3 +1052,87 @@
 
 16. cooderl/wewe-rss | TypeScript | 9.6k★
     把公众号变成 RSS，私有化部署，基于微信读书
+
+## 专题：独立开发者项目
+
+40 项
+
+1. Translator Max | https://translatormax.com | 作者 TranslatorMax | 2026-12-17 | 已上线 | AI 工具 | —★
+
+2. Vellora | https://mirad-tech.github.io/vellora/ | 作者 mirad | 2026-12-17 | 已上线 | 开发工具 | —★
+
+3. Skydive Guide | https://skydiveopenai.com/zh | 作者 liuzhen264 | 2026-12-17 | 已上线 | AI 工具 | —★
+
+4. 年会抽签台 | https://zhuankuai.com/o/bread/u6qxsczhf | 作者 jinbinyang | 2026-12-17 | 已上线 | AI 工具 | —★
+
+5. EntryKite | https://entrykite.com/zh/ | 作者 EntryKite | 2026-12-17 | 已上线 | 其他 | —★
+
+6. 运费侦探 | https://yunfei-zhentan.deed.page/reader.html | 作者 zhuangyuan8585-spec | 2026-12-17 | 已上线 | 浏览器扩展 | —★
+
+7. GitSteam | https://gitsteam.51winwin.com/ | 作者 jordanxjason08-ironman | 2026-12-17 | 已上线 | 开发工具 | —★
+
+8. AI Image to Image | https://aiimagetoimage.dev/zh | 作者 Horace | 2026-12-17 | 已上线 | AI 工具 | —★
+
+9. VPS叮 | https://vpsding.com/ | 作者 0xkaka | 2026-12-17 | 已上线 | 其他 | —★
+
+10. WordCut 字剪 | https://zzgtylor.github.io/WordCut/ | 作者 zzgtylor | 2026-12-16 | 已上线 | 开发工具 | —★
+
+11. 好AI导演 | https://haoaicenter.com/ | 作者 好AI导演团队 | 2026-12-16 | 已上线 | AI 工具 | —★
+
+12. PredictScope | https://predictscope.app/ | 作者 mark-timeless | 2026-12-16 | 已上线 | AI 工具 | —★
+
+13. SoloConvert | https://soloconvert.com/zh | 作者 iiwish | 2026-12-16 | 已上线 | 内容创作 | —★
+
+14. 接单成本计算器 | https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=indielist | 作者 First Sale Arena | 2026-12-16 | 已上线 | 开发工具 | —★
+
+15. SoundStickerHub | https://soundstickerhub.com/ | 作者 Canoe | 2026-12-16 | 已上线 | 内容创作 | —★
+
+16. 慢识 | https://meta.appinn.net/t/topic/98529 | 作者 制伴科技 | 2026-12-16 | 已上线 | 移动应用 | —★
+
+17. 碳基生存指南 | https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/ | 作者 pkuhanchao-lgtm | 2026-12-16 | 已上线 | AI 工具 | —★
+
+18. Weekend 周末 | https://weekend.my-ai.club/ | 作者 Weekend 项目 | 2026-12-16 | 已上线 | 其他 | —★
+
+19. Story Loom | https://hannes-software.com/story-loom/ | 作者 Hannes Wan | 2026-12-16 | 已上线 | 其他 | —★
+
+20. Mardo | https://mardoapp.com/ | 作者 Yating Zhao | 2026-12-16 | 已上线 | 移动应用 | —★
+
+21. NOVIP 大学生免费工具箱 | https://novip.site | 作者 龚锐恺 Steven Gong | 2026-12-16 | 已上线 | 开发工具 | —★
+
+22. TERRA · 境壁 | https://meloza.app | 作者 zhanghucheng | 2026-12-16 | 已上线 | 开发工具 | —★
+
+23. KeyboardTest.dev | https://keyboardtest.dev/zh-cn/ | 作者 Lessmedium | 2026-12-16 | 已上线 | 其他 | —★
+
+24. 羊毛堆 | https://yangmaodui.com/ | 作者 羊毛堆团队 | 2026-12-16 | 已上线 | AI 工具 | —★
+
+25. 她形 FORMA | https://formacoach.top/?utm_source=indie_cn | 作者 Corrie Nova | 2026-12-16 | 已上线 | 开发工具 | —★
+
+26. 信号早报 | https://signal-brief-e8i.pages.dev/?utm_source=indie_cn | 作者 ChengTang1205 | 2026-12-16 | 已上线 | 开发工具 | —★
+
+27. Seller Cost Lab | https://dapetpet.itch.io/seller-cost-lab | 作者 dapetpet | 2026-12-16 | 已上线 | 浏览器扩展 | —★
+
+28. Grok 大学中文学习站 | https://grok.51winwin.com/?lang=zh | 作者 jordanxjason08-ironman | 2026-12-16 | 已上线 | AI 工具 | —★
+
+29. Tucope | https://www.tucope.com/zh | 作者 Jeriel（台湾） | 2026-12-16 | 已上线 | AI 工具 | —★
+
+30. 云佳压图 | https://tools.xyunjia.com/sku/ | 作者 云佳压图团队 | 2026-12-16 | 已上线 | 浏览器扩展 | —★
+
+31. Anagnoraxis 网络检测 | https://net.anagnoraxis.com/ | 作者 Anagnoraxis | 2026-12-16 | 已上线 | 浏览器扩展 | —★
+
+32. BayDL | https://baydl.com/ | 作者 Daniel Gross | 2026-12-15 | 已上线 | AI 工具 | —★
+
+33. 易拓 AI · 字幕校时 | https://yan9651688.github.io/yituo-ai-lab/retime.html?src=share | 作者 老颜 | 2026-12-15 | 已上线 | AI 工具 | —★
+
+34. CropImages | https://cropimages.app/zh/ | 作者 CropImages | 2026-12-15 | 已上线 | 浏览器扩展 | —★
+
+35. InvisiCopilot 隐翼 | https://invisicopilot.com/zh/ | 作者 隐翼团队 | 2026-12-15 | 已上线 | 其他 | —★
+
+36. 小暖窩 Nestmates | https://apps.apple.com/tw/app/id6845091708 | 作者 Ken | 2026-12-15 | 已上线 | 移动应用 | —★
+
+37. 有空嗎 Anyfree | https://apps.apple.com/tw/app/id6846340256 | 作者 Ken | 2026-12-15 | 已上线 | 移动应用 | —★
+
+38. Daylog | https://apps.apple.com/tw/app/id6788821606 | 作者 Ken | 2026-12-15 | 已上线 | 生活 | —★
+
+39. MeetNewAI | https://meetnewai.com/zh | 作者 Kai Jiang | 2026-12-15 | 已上线 | AI 工具 | —★
+
+40. Dotslug | https://dotslug.com | 作者 Kai Jiang | 2026-12-15 | 已上线 | 其他 | —★

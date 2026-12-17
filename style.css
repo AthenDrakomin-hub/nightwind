@@ -573,3 +573,36 @@ details.seg-fold > .fold-body {
   .ep-row { grid-template-columns: 1fr; gap: 3px; }
   .code { font-size: 12px; padding: 12px; }
 }
+/* ---------- 独立开发者专题 ---------- */
+.ind-row { grid-template-columns: 52px 1fr 132px 118px 96px; }
+.ind-thead { grid-template-columns: 52px 1fr 132px 118px 96px; }
+.ind-main { min-width: 0; }
+.ind-main .name a { color: var(--ink); }
+.ind-main .name a:hover { color: var(--accent); }
+.ind-author-cell { font-size: 13px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ind-author-cell a { color: var(--muted); }
+.ind-author-cell a:hover { color: var(--accent); }
+.ind-date { font-size: 13px; color: var(--muted); }
+.seg-btn-more {
+  font: inherit;
+  font-size: 13px;
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.seg-btn-more:hover { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+@media (max-width: 860px) {
+  .ind-row {
+    grid-template-columns: 30px 1fr 84px;
+    grid-template-areas: "rank main meta";
+    gap: 4px 10px;
+  }
+  .ind-thead { display: none; }
+  .ind-row .ind-main { grid-area: main; }
+  .ind-row .num { display: none; }
+  .ind-row .ind-date { grid-area: meta; display: block; text-align: right; font-size: 12px; align-self: start; }
+  .ind-row .ind-author-cell { grid-column: 2 / 4; font-size: 12px; }
+}
