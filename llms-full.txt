@@ -1,6 +1,6 @@
 # YF 智能热榜 · 全量条目
 
-生成时间：2026-12-17T09:05:52+08:00
+生成时间：2026-12-22T17:13:38+08:00
 来源：https://yefeng.us.cc/
 
 ## 月榜 2026 年 12 月
@@ -1136,3 +1136,127 @@
 39. MeetNewAI | https://meetnewai.com/zh | 作者 Kai Jiang | 2026-12-15 | 已上线 | AI 工具 | —★
 
 40. Dotslug | https://dotslug.com | 作者 Kai Jiang | 2026-12-15 | 已上线 | 其他 | —★
+
+## 专题：短信发件人与网关
+
+40 项
+
+1. textbee/textbee | TypeScript | 3.5k★
+    开源短信网关：手机装应用即变身网关，配套仪表盘、API 与 Android SDK
+
+2. NdoleStudio/httpsms | Go | 7.4k★
+    通过 HTTP API 用 Android 手机收发短信，带 Go 客户端与服务端
+
+3. twilio/twilio-python | Python | 2.1k★
+    Twilio 官方 Python 客户端，短信/语音/WhatsApp
+
+4. chenxuuu/sms_forwarding | HTML | 1.7k★
+    低成本硬件短信转发器：ML307 + ESP32C3，支持 eSIM 管理
+
+5. MddIdd/mdd-sim-gateway | Python | 742★
+    自托管的 SIM/eSIM 网关，VoWiFi 通话与短信
+
+6. gammu/gammu | C | 604★
+    Gammu：手机/GSM 模块管理工具，短信、通话、USSD 都支持
+
+7. capcom6/android-sms-gateway | Kotlin | 6.2k★
+    把 Android 手机变成可编程短信网关，提供 HTTP API，可收发短信
+
+8. teesofttech/SMSBridge | C# | 342★
+    提供商无关的 .NET 短信发送 SDK
+
+9. overtrue/easy-sms | PHP | 3.3k★
+    PHP 多渠道短信发送组件，一套接口接多家服务商
+
+10. daslearning-org/OpenSMS | Python | 409★
+    本地托管的开源 SMS API 服务器
+
+11. SMS2Email/SMS2Email | Kotlin | 217★
+    Android 应用，把短信转发到 SMTP 邮箱
+
+12. pppscn/SmsForwarder | Kotlin | 29.7k★
+    监控 Android 短信、来电、通知，按规则转发到钉钉、企业微信、Webhook 等
+
+13. android-sms-gateway/server | Go | 212★
+    配套的自托管服务端，负责调度与转发短信
+
+14. typpo/textbelt | JavaScript | 3.4k★
+    免费发短信的 API 服务（自带服务端）
+
+15. 3899/SimAdmin | Rust | 910★
+    面向 Debian 蜂窝 CPE、随身 WiFi、软路由的 SIM/eSIM 与短信管理面板
+
+16. dromara/SMS4J | Java | 1.3k★
+    Java 短信聚合框架，集成多家短信 SDK，免去逐个接入
+
+17. jookies/jasmin | Python | 1.2k★
+    开源短信网关 Jasmin，SMPP 路由与计费，运营商级
+
+18. ZhongFuCheng3y/austin | Java | 6.1k★
+    消息推送平台，统一下发短信、邮件、微信、钉钉等
+
+19. farhadi/node-smpp | JavaScript | 434★
+    Node.js 的 SMPP 客户端与服务器实现
+
+20. stefanfoulis/django-sendsms | Python | 265★
+    Django 发短信的简单 API
+
+21. haxpax/gosms | Go | 1.5k★
+    Go 写的本地短信网关，接 GSM 调制解调器或 HTTP 网关
+
+22. ushahidi/SMSSync | Java | 1.2k★
+    老牌 Android 短信网关，把手机收到的短信同步到服务端
+
+23. Lihuanghe/SMSGate | Java | 1.2k★
+    Netty4 三网合一短信网关核心框架，支持 CMPP / SMPP3.4 / SGIP1.2 / SMGP3
+
+24. playsms/playsms | PHP | 899★
+    短信网关与批量短信的 Web 管理界面
+
+25. bogkonstantin/android_income_sms_gateway_webhook | Java | 726★
+    极简：Android 收到短信后转发到指定 URL
+
+26. traccar/traccar-sms-gateway | Kotlin | 705★
+    Traccar 的 Android 短信网关，GPS 追踪场景里发短信指令
+
+27. knadh/otpgateway | Go | 561★
+    独立的 OTP 验证服务，带用户地址簿与验证流程
+
+28. fiorix/go-smpp | Go | 259★
+    Go 的 SMPP 3.4 协议实现
+
+29. tzsk/sms | PHP | 320★
+    Laravel 短信网关集成包
+
+30. skylerhes/sms-bridge | Python | 427★
+    把 USB 上网卡插到 Linux（树莓派/玩客云）变成「云手机」，自动收短信
+
+31. faucamp/python-gsmmodem | Python | 396★
+    Python 控制 GSM 调制解调器的库
+
+32. dushixiang/uart_sms_forwarder | TypeScript | 393★
+    Air780 短信 UART 转发器
+
+33. cooperlyt/keycloak-phone-provider | Java | 360★
+    Keycloak 的手机号与短信登录提供者
+
+34. juancresc/SMSHub | Kotlin | 278★
+    Android 短信网关应用，支持收发短信
+
+35. opentelecoms-org/jsmpp | Java | 263★
+    Java 版 SMPP 协议库
+
+36. kalkun-sms/Kalkun | PHP | 237★
+    开源 Web 短信管理器
+
+37. pentagridsec/smsgate | Python | 235★
+    Python 写的短信网关服务器
+
+38. opensmpp/opensmpp | Java | 211★
+    Java 的 SMPP 库与网关
+
+39. adammck/pygsm | Python | 136★
+    Python 通过 GSM 调制解调器收发短信
+
+40. ibnux/Android-SMS-Gateway | Java | 131★
+    用 Firebase 推送让 Android 手机充当短信网关

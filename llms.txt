@@ -3,7 +3,7 @@
 > 每天采集 GitHub 开源项目，按「动量」排序而不是 star 总量。
 > 提供月榜、周榜、每日精选 TOP10 与垂直专题，全部数据为纯 JSON，可直接 fetch 读取。
 
-最后更新：2026-12-17T09:05:52+08:00
+最后更新：2026-12-22T17:13:38+08:00
 
 ## 这个站点是什么
 
@@ -26,6 +26,7 @@
 - [专题：自动化聊天](https://yefeng.us.cc/data/special/chat.json): 19 项，机器人框架、微信接入、多客服
 - [专题：微信生态](https://yefeng.us.cc/data/special/wechat.json): 16 项，公众号 SDK、采集、排版、推送
 - [专题：独立开发者项目](https://yefeng.us.cc/data/special/indie.json): 1442 项，中文独立开发者的网站、App 与工具
+- [专题：短信发件人与网关](https://yefeng.us.cc/data/special/sms.json): 44 项，手机网关、GSM 模组、SMPP、发送 SDK
 - [全量文本 llms-full.txt](https://yefeng.us.cc/llms-full.txt): 当前各期榜单的完整条目，一次读完
 - [RSS feed](https://yefeng.us.cc/feed.xml): 每期新榜一条，适合订阅与增量抓取
 
@@ -71,6 +72,7 @@
 - [自动化聊天](https://yefeng.us.cc/chat.html)
 - [微信生态](https://yefeng.us.cc/wechat.html)
 - [独立开发者项目](https://yefeng.us.cc/indie.html)
+- [短信发件人与网关](https://yefeng.us.cc/sms.html)
 - [品牌与引用规范](https://yefeng.us.cc/brand.html)
 
 ## 引用与许可
