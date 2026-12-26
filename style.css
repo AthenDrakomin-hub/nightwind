@@ -606,3 +606,36 @@ details.seg-fold > .fold-body {
   .ind-row .ind-date { grid-area: meta; display: block; text-align: right; font-size: 12px; align-self: start; }
   .ind-row .ind-author-cell { grid-column: 2 / 4; font-size: 12px; }
 }
+
+/* ---------- 仓库对标页 ---------- */
+.mg { padding: 34px 0 0; border-top: 1px solid var(--line); margin-top: 26px; }
+.mg:first-child { border-top: 0; margin-top: 10px; }
+.mg-line { font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+.mg-title { margin: 0; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.1; letter-spacing: -.01em; }
+.mg-title a { color: var(--ink); }
+.mg-title a:hover { color: var(--accent); }
+.mg-desc { margin-top: 8px; font-size: 15px; color: var(--ink-2); max-width: 880px; line-height: 1.6; }
+.mg-repo-meta { margin-top: 6px; font-size: 12px; color: var(--muted); }
+.mg-refs { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; }
+.mg-ref { background: var(--bg-soft); padding: 14px 16px; border-left: 3px solid var(--ink); }
+.mg-ref-top { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.mg-ref-name { font-size: 16px; font-weight: 600; color: var(--ink); letter-spacing: -.01em; }
+.mg-ref-name:hover { color: var(--accent); }
+.mg-ref-meta { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.mg-ref-desc { margin-top: 5px; font-size: 14px; color: var(--muted); line-height: 1.55; }
+.mg-verdict { margin-top: 10px; display: grid; gap: 6px; }
+.mg-take, .mg-drop { font-size: 14px; line-height: 1.6; color: var(--ink-2); }
+.mg-take b, .mg-drop b {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 6px;
+  margin-right: 8px;
+  vertical-align: 1px;
+}
+.mg-take b { background: var(--ink); color: #fff; }
+.mg-drop b { background: #fdeceb; color: var(--down); }
+@media (max-width: 860px) {
+  .mg-ref { padding: 12px; }
+  .mg-title { font-size: 21px; }
+}

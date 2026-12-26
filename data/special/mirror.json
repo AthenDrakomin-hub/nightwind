@@ -1,0 +1,661 @@
+{
+ "topic": "mirror",
+ "title": "仓库对标",
+ "kicker": "专题 · 你的仓库 × 头部开源",
+ "intro": "按你 GitHub 仓库的技术栈与方向，找同领域头部开源项目，逐条写：对你哪个仓库，取什么、弃什么。",
+ "note": "「取 / 弃」是人工判断（基于各项目 README 与仓库描述），星标与活跃度由 GitHub API 实时读取。对标不是让你照搬，是让你少走别人已经走过的弯路。",
+ "generated_at": "2026-12-27T03:06:55+08:00",
+ "date": "2026-12-27",
+ "total": 14,
+ "ref_total": 40,
+ "groups": [
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "repo_url": "https://github.com/zhouxiaoka/autoclip",
+   "name": "autoclip",
+   "lang": "Python",
+   "stars": 25217,
+   "desc": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "line": "AI 长视频剪辑",
+   "pushed_at": "2026-12-26T15:38:52Z",
+   "refs": [
+    {
+     "full_name": "Huanshere/VideoLingo",
+     "url": "https://github.com/Huanshere/VideoLingo",
+     "stars": 19834,
+     "forks": 2199,
+     "lang": "Python",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-26T12:17:52Z",
+     "desc": "Netflix-level subtitle cutting, translation, alignment, and even dubbing - one-click fully automated AI video subtitle team | Netflix级字幕切割、翻译、对齐、甚至加上配音，一键全自动视频搬运AI字幕组",
+     "take": "把「识别 → 翻译 → 对齐 → 配音」拆成四段，每段可单独换模型；字幕按句切分再配词级时间戳，时间轴才对得上。",
+     "drop": "Streamlit 单进程界面 + 下载入口是演示形态，长任务要等到天荒地老；autoclip 是桌面端「一个链接出片」，别做成上传后干等。"
+    },
+    {
+     "full_name": "alibaba-damo-academy/FunClip",
+     "url": "https://github.com/alibaba-damo-academy/FunClip",
+     "stars": 6736,
+     "forks": 814,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-26T18:31:11Z",
+     "desc": "FunASR-powered video transcription, subtitle generation, and LLM-assisted clipping tool with a local Gradio UI.",
+     "take": "FunASR 的语音转写 + 词级时间戳是剪口播的地基；「把转写文本交给 LLM 选高光句」这一步可以直接复刻。",
+     "drop": "按文本区间硬切，没有镜头语言；真剪的时候要留切点缓冲与画面连续性，不能只用标点断句。"
+    },
+    {
+     "full_name": "haziqahmedqasmi/PeakCut",
+     "url": "https://github.com/haziqahmedqasmi/PeakCut",
+     "stars": 2403,
+     "forks": 711,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-22T06:23:26Z",
+     "desc": "AI clipping for long videos and live streams. Free, self-hosted, with your own AI key. Sponsored by Zernio: https://zernio.link/haziq-qasmi",
+     "take": "直播边录边切（流还在就先切）+ 9:16 竖版 + 逐词字幕 + 开头 hook，是短视频成品的标准规格。",
+     "drop": "托管版把录流放服务器上、开源版要自带 AI key——别把「云版才有的能力」当成开源默认。"
+    },
+    {
+     "full_name": "JimLiu/baocut",
+     "url": "https://github.com/JimLiu/baocut",
+     "stars": 2023,
+     "forks": 215,
+     "lang": "TypeScript",
+     "license": "NOASSERTION",
+     "pushed_at": "2026-12-26T08:22:18Z",
+     "desc": "BaoCut: an AI video agent with an editable timeline. Transcribe, subtitle, translate, dub, cut and animate.",
+     "take": "agent 下命令剪辑、结果落在可继续拖拽的时间线上：AI 剪完不是终点，人能接手才是可用。",
+     "drop": "它押注「agent 直接操作编辑器」，对还在打基础剪辑的阶段太超前，不急着追。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/lexiangim",
+   "repo_url": "https://github.com/AthenDrakomin-hub/lexiangim",
+   "name": "lexiangim",
+   "lang": "Go",
+   "stars": 0,
+   "desc": "乐享 IM v1.0.0:JuggleIM 深度二开的全链路 IM,核心服务 + 业务服务 + 用户端 + 后台,支持千人在线",
+   "line": "Go 全链路 IM",
+   "pushed_at": "2026-09-04T20:54:02Z",
+   "refs": [
+    {
+     "full_name": "OpenIMSDK/Open-IM-Server",
+     "url": "https://github.com/OpenIMSDK/Open-IM-Server",
+     "stars": 16824,
+     "forks": 2975,
+     "lang": "Go",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-11-17T03:59:56Z",
+     "desc": "IM Chat OpenClaw",
+     "take": "服务端与各端 SDK 分仓、统一鉴权与回调；多端一致性靠 SDK 层兜住，业务层不重复写逻辑。",
+     "drop": "微服务拆得极细，几十个进程单机部署很重；千人在线不需要照搬它的拆分粒度。"
+    },
+    {
+     "full_name": "juggleim/im-server",
+     "url": "https://github.com/juggleim/im-server",
+     "stars": 3559,
+     "forks": 381,
+     "lang": "Go",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-21T08:49:48Z",
+     "desc": "IM Chat, High-performance, scalable, self-hosted instant messaging server in Go — private chat, groups, chatrooms, WebSocket and REST APIs.",
+     "take": "你二开的上游：对照它的会话/消息表结构与推送通道抽象，改业务前先弄明白它的扩展点。",
+     "drop": "别在自己的 fork 里堆满业务且长期不回推——上游还在更新，要么定期 rebase，要么写清 fork 边界。"
+    },
+    {
+     "full_name": "teamgram/teamgram-server",
+     "url": "https://github.com/teamgram/teamgram-server",
+     "stars": 2302,
+     "forks": 450,
+     "lang": "Go",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-10-26T10:09:37Z",
+     "desc": "Unofficial open source mtproto server written in golang with compatible telegram client.",
+     "take": "群组 / 会话 / 用户三层分表，成员规模大时仍有界；可以对照看你的群消息投递模型。",
+     "drop": "MTProto 那套协议栈跟你的 WebSocket/私有协议不是一回事，学结构就好。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/tailchat-source",
+   "repo_url": "https://github.com/AthenDrakomin-hub/tailchat-source",
+   "name": "tailchat-source",
+   "lang": "TypeScript",
+   "stars": 0,
+   "desc": "財訊 IM:TailChat 二开,面向金融行业的高质量交流即时通讯平台",
+   "line": "TailChat 二开（金融 IM）",
+   "pushed_at": "2026-06-22T21:36:16Z",
+   "refs": [
+    {
+     "full_name": "msgbyte/tailchat",
+     "url": "https://github.com/msgbyte/tailchat",
+     "stars": 3651,
+     "forks": 399,
+     "lang": "TypeScript",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-11-25T15:39:53Z",
+     "desc": "Next generation noIM application in your own workspace, not only another Slack/Discord/Rocket.chat",
+     "take": "插件化的客户端架构：面板与消息渲染通过 plugin API 注册，二开不必改核心。",
+     "drop": "它定位是兴趣社群的 noIM，没有金融场景的合规留痕与审计，这部分不能指望上游。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/qipai",
+   "repo_url": "https://github.com/AthenDrakomin-hub/qipai",
+   "name": "qipai",
+   "lang": "Java",
+   "stars": 0,
+   "desc": "V-POKER 棋牌竞技平台:uni-app(Vue3)横屏 16:9 前端 + Spring Boot 2.7 后端(MyBatis-Plus/MySQL),含完整 Nginx/WS 部署方案",
+   "line": "棋牌竞技平台（uni-app + Spring Boot）",
+   "pushed_at": "2026-12-16T18:48:04Z",
+   "refs": [
+    {
+     "full_name": "ishikota/PyPokerEngine",
+     "url": "https://github.com/ishikota/PyPokerEngine",
+     "stars": 728,
+     "forks": 204,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2024-04-10T13:40:46Z",
+     "desc": "Poker engine for poker AI development in Python",
+     "take": "「牌型评估 / 牌局状态机 / 玩家」三层解耦，牌型判断能脱离房间代码单测；你的 poker-core 正好对齐这个划分。",
+     "drop": "Python 且面向 AI 训练，性能与随机性不适用线上发牌。"
+    },
+    {
+     "full_name": "dickreuter/neuron_poker",
+     "url": "https://github.com/dickreuter/neuron_poker",
+     "stars": 729,
+     "forks": 195,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2025-08-04T03:48:33Z",
+     "desc": "Texas holdem OpenAi gym poker environment with reinforcement learning based on keras-rl. Includes virtual rendering and montecarlo for equity calculation.",
+     "take": "把牌局抽象成环境（状态 / 动作 / 收益），将来接 AI 对手或复盘时省一层封装。",
+     "drop": "强化学习训练那套对线上业务无意义，只看状态抽象。"
+    },
+    {
+     "full_name": "brunoscopelliti/poker-holdem-engine",
+     "url": "https://github.com/brunoscopelliti/poker-holdem-engine",
+     "stars": 122,
+     "forks": 49,
+     "lang": "JavaScript",
+     "license": "MIT",
+     "pushed_at": "2023-01-07T04:01:21Z",
+     "desc": "Texas hold'em poker engine",
+     "take": "纯 JS 的牌型与下注轮逻辑，适合作为对照实现的测试向量来源（同一手牌两边跑一遍）。",
+     "drop": "只做 Texas Hold'em，没有斗牛 / 三公这类本地玩法。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/JinYangRAG",
+   "repo_url": "https://github.com/AthenDrakomin-hub/JinYangRAG",
+   "name": "JinYangRAG",
+   "lang": "TypeScript",
+   "stars": 0,
+   "desc": "这个系统用 RAG 把所有业务知识都装进了浏览器里，随用随调，不仅能保证信息准确，还能秒级响应，本质就是用 AI 给业务员打造了一个永不掉线的 “业务外挂”。",
+   "line": "业务知识 RAG（浏览器内）",
+   "pushed_at": "2026-12-16T18:52:35Z",
+   "refs": [
+    {
+     "full_name": "labring/FastGPT",
+     "url": "https://github.com/labring/FastGPT",
+     "stars": 30240,
+     "forks": 7381,
+     "lang": "TypeScript",
+     "license": "NOASSERTION",
+     "pushed_at": "2026-12-26T06:52:05Z",
+     "desc": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develo",
+     "take": "「数据集 → 集合 → 块 → 向量」四层模型 + 可视化流程编排，知识库管理界面的信息结构可以照搬。",
+     "drop": "TypeScript 全栈但带 Mongo/PG/向量库一堆组件；你在浏览器里跑，别把它的重依赖带进来。"
+    },
+    {
+     "full_name": "HKUDS/RAG-Anything",
+     "url": "https://github.com/HKUDS/RAG-Anything",
+     "stars": 25854,
+     "forks": 3032,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-23T07:16:49Z",
+     "desc": "\"RAG-Anything: All-in-One RAG Framework\"",
+     "take": "多模态文档（PDF / 图 / 表）的解析管线，把「怎么切」做成可替换的 parser。",
+     "drop": "依赖一堆模型与 GPU，本地跑不动。"
+    },
+    {
+     "full_name": "deepset-ai/haystack",
+     "url": "https://github.com/deepset-ai/haystack",
+     "stars": 27333,
+     "forks": 3664,
+     "lang": "Python",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-25T14:23:01Z",
+     "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generatio",
+     "take": "pipeline 化的组件契约：每个节点有明确输入输出，测试时可以逐节点 mock。",
+     "drop": "Python 生态，类型系统抄不过来，抄它的契约思想即可。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/yf-baixiaosheng",
+   "repo_url": "https://github.com/AthenDrakomin-hub/yf-baixiaosheng",
+   "name": "yf-baixiaosheng",
+   "lang": "Python",
+   "stars": 0,
+   "desc": "YF 智能财经百晓生:A股/港股/特朗普/AI/金流五域财经情报与决策中枢(四时段 pipeline + 四份报告分发)",
+   "line": "财经情报与决策中枢（Python）",
+   "pushed_at": "2026-12-10T14:38:15Z",
+   "refs": [
+    {
+     "full_name": "OpenBB-finance/OpenBB",
+     "url": "https://github.com/OpenBB-finance/OpenBB",
+     "stars": 76995,
+     "forks": 8093,
+     "lang": "Python",
+     "license": "NOASSERTION",
+     "pushed_at": "2026-11-29T20:31:11Z",
+     "desc": "Open Data Platform for analysts, quants and AI agents.",
+     "take": "provider 抽象：同一数据项挂多个来源，按可用性/限流切换；你的五域抓取也该这么分层。",
+     "drop": "它现在是 Open Data Platform，组件多、上手重，只用它的 provider 设计思路。"
+    },
+    {
+     "full_name": "akfamily/akshare",
+     "url": "https://github.com/akfamily/akshare",
+     "stars": 23916,
+     "forks": 3645,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-26T06:35:48Z",
+     "desc": "AKShare is an elegant and simple financial data interface library for Python, built for human beings! 开源财经数据接口库",
+     "take": "接口命名统一（一张数据字典），返回结构规整；把你抓的多源数据按它的命名归类，换源不用改业务。",
+     "drop": "靠网页采集，上游改版就失效；别把它当稳定依赖，要加缓存和兜底。"
+    },
+    {
+     "full_name": "vnpy/vnpy",
+     "url": "https://github.com/vnpy/vnpy",
+     "stars": 46882,
+     "forks": 12676,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-22T10:12:54Z",
+     "desc": "基于Python的开源量化交易平台开发框架",
+     "take": "事件驱动引擎：事件 → 引擎 → 策略，pipeline 要从定时批处理变实时时的参考。",
+     "drop": "它主打交易执行（CTP 等），不做下单没必要引入。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/QY-quant",
+   "repo_url": "https://github.com/AthenDrakomin-hub/QY-quant",
+   "name": "QY-quant",
+   "lang": "TypeScript",
+   "stars": 0,
+   "desc": "量化交易终端(OpenTrader 二开):多交易所行情与策略面板,TypeScript",
+   "line": "量化交易终端（OpenTrader 二开）",
+   "pushed_at": "2026-12-06T08:26:54Z",
+   "refs": [
+    {
+     "full_name": "freqtrade/freqtrade",
+     "url": "https://github.com/freqtrade/freqtrade",
+     "stars": 58397,
+     "forks": 12017,
+     "lang": "Python",
+     "license": "GPL-3.0",
+     "pushed_at": "2026-12-26T13:16:38Z",
+     "desc": "Free, open source crypto trading bot",
+     "take": "同一份策略代码跑回测 → 干跑 → 实盘，模式切换不改代码；你的终端要加回测面板就照这个分层。",
+     "drop": "以加密货币为主、Python 生态，只能当模式参考。"
+    },
+    {
+     "full_name": "microsoft/qlib",
+     "url": "https://github.com/microsoft/qlib",
+     "stars": 51474,
+     "forks": 8126,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-09T12:44:03Z",
+     "desc": "Qlib is an AI-oriented Quant investment platform that aims to use AI tech to empower Quant Research, from exploring ideas to implementing productions. Qlib supports diverse ML modeling paradigms, including supervised lea",
+     "take": "「数据层 → 因子/特征 → 模型 → 回测」的分层，以及数据版本化的做法。",
+     "drop": "ML 依赖极重，小团队用不起来。"
+    },
+    {
+     "full_name": "vnpy/vnpy",
+     "url": "https://github.com/vnpy/vnpy",
+     "stars": 46882,
+     "forks": 12676,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-12-22T10:12:54Z",
+     "desc": "基于Python的开源量化交易平台开发框架",
+     "take": "行情网关 / 交易接口 / 策略模块的插件式划分，接多交易所时不至于耦合。",
+     "drop": "偏 CTP 期货，海外交易所支持需自行扩展。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/DistribUp",
+   "repo_url": "https://github.com/AthenDrakomin-hub/DistribUp",
+   "name": "DistribUp",
+   "lang": "TypeScript",
+   "stars": 0,
+   "desc": "DistribUp:自托管 iOS/Android 应用分发 + 按需重签名,跑在 Cloudflare Workers + D1 + R2",
+   "line": "iOS/Android 分发与按需重签名（Cloudflare Workers）",
+   "pushed_at": "2026-09-28T09:07:23Z",
+   "refs": [
+    {
+     "full_name": "majd/ipatool",
+     "url": "https://github.com/majd/ipatool",
+     "stars": 12933,
+     "forks": 1152,
+     "lang": "Go",
+     "license": "MIT",
+     "pushed_at": "2026-12-25T22:28:26Z",
+     "desc": "Command-line tool that allows you to search for iOS, iPadOS, tvOS, watchOS, visionOS, and macOS apps on the App Store, and download .ipa or macOS .pkg app packages.",
+     "take": "Apple ID 登录 → 搜索 → 下载 IPA 的完整流程（含 2FA），是不越狱拿安装包的标准路径。",
+     "drop": "CLI（Go），只做下载；重签名与分发要接你自己的 Workers + R2 流程。"
+    },
+    {
+     "full_name": "DanTheMan827/ios-app-signer",
+     "url": "https://github.com/DanTheMan827/ios-app-signer",
+     "stars": 6354,
+     "forks": 1152,
+     "lang": "Objective-C",
+     "license": "GPL-3.0",
+     "pushed_at": "2026-09-17T02:30:24Z",
+     "desc": "This is an app for OS X that can (re)sign apps and bundle them into ipa files that are ready to be installed on an iOS device.",
+     "take": "「解包 → 换描述文件/证书 → 重签 → 打包」的步骤清单，对照它的 entitlements 处理。",
+     "drop": "macOS 原生 GUI（Obj-C），只能当流程参考。"
+    },
+    {
+     "full_name": "nowsecure/node-applesign",
+     "url": "https://github.com/nowsecure/node-applesign",
+     "stars": 487,
+     "forks": 79,
+     "lang": "TypeScript",
+     "license": "MIT",
+     "pushed_at": "2026-11-20T18:08:16Z",
+     "desc": "NodeJS module and commandline utility for re-signing iOS applications (IPA files).",
+     "take": "Node 里调 zsign 重签的接口形状；本地重签服务可以照这个签名。",
+     "drop": "需要本地二进制，Workers 里跑不了。"
+    },
+    {
+     "full_name": "bahattinkoc/ipaverse",
+     "url": "https://github.com/bahattinkoc/ipaverse",
+     "stars": 704,
+     "forks": 47,
+     "lang": "Swift",
+     "license": "MIT",
+     "pushed_at": "2026-09-22T05:55:38Z",
+     "desc": "Download, re-sign, and sideload iOS, iPadOS, macOS, tvOS & visionOS apps without Xcode or Terminal — plus an authorized security-testing toolkit (ATS bypass, Frida injection, static scan, FairPlay dump).",
+     "take": "下载 + 重签 + 侧载的一体化体验，可以看它怎么组织 CLI 交互。",
+     "drop": "依赖 Apple ID 与证书；按需重签要自己解决证书来源。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/proxy-pool",
+   "repo_url": "https://github.com/AthenDrakomin-hub/proxy-pool",
+   "name": "proxy-pool",
+   "lang": "Python",
+   "stars": 0,
+   "desc": "[仅维护] 自建代理池 - 自动抓取多源代理、多线程批量验证、健康度评分、REST API 取用",
+   "line": "自建代理池（Python）",
+   "pushed_at": "2026-10-02T11:35:48Z",
+   "refs": [
+    {
+     "full_name": "jhao104/proxy_pool",
+     "url": "https://github.com/jhao104/proxy_pool",
+     "stars": 23831,
+     "forks": 5389,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-06-15T14:36:35Z",
+     "desc": "Python ProxyPool for web spider",
+     "take": "「抓 → 校验 → 存 → 提供 API」的最短闭环，带 Web 管理界面；健康度评分可挂它的 schema。",
+     "drop": "用 Redis 存，单机小池是多余依赖；SQLite / 内存足够。"
+    },
+    {
+     "full_name": "SpiderClub/haipproxy",
+     "url": "https://github.com/SpiderClub/haipproxy",
+     "stars": 5519,
+     "forks": 886,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2022-12-26T11:50:58Z",
+     "desc": ":sparkling_heart: High available distributed ip proxy pool, powerd by Scrapy and Redis",
+     "take": "分布式抓取 + 队列的多节点结构，池子大了再抄。",
+     "drop": "组件多（Redis + 多个 crawler/validator），现在上会过重。"
+    },
+    {
+     "full_name": "MikeChongCan/scylla",
+     "url": "https://github.com/MikeChongCan/scylla",
+     "stars": 4017,
+     "forks": 464,
+     "lang": "Python",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-11-03T02:00:41Z",
+     "desc": "Intelligent proxy pool for Humans™ to extract content from the internet and build your own Large Language Models in this new AI era",
+     "take": "代理质量打分（可用率 / 延迟）的打分思路。",
+     "drop": "需要外部数据库，不适合单文件启动。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/youxiang",
+   "repo_url": "https://github.com/AthenDrakomin-hub/youxiang",
+   "name": "youxiang",
+   "lang": "HTML",
+   "stars": 0,
+   "desc": "[仅维护] LightningMail 闪电邮:批量接码邮局 SaaS 面板,内置 Nginx 反代 + 自动 Let's Encrypt HTTPS",
+   "line": "接码邮局 SaaS 面板",
+   "pushed_at": "2026-10-10T09:34:49Z",
+   "refs": [
+    {
+     "full_name": "dreamhunter2333/cloudflare_temp_email",
+     "url": "https://github.com/dreamhunter2333/cloudflare_temp_email",
+     "stars": 12311,
+     "forks": 8214,
+     "lang": "TypeScript",
+     "license": "MIT",
+     "pushed_at": "2026-12-26T15:59:51Z",
+     "desc": "Self-host temporary email on your own domain with Cloudflare Workers. Send and receive mail with attachments and use SMTP, IMAP, or Telegram. | 基于 Cloudflare Workers 自建域名临时邮箱，支持收发邮件、附件、SMTP、IMAP 和 Telegram。",
+     "take": "Cloudflare Email Routing 收件 → Worker 落 D1 → 前端看邮件；邮箱可无限创建，配合转发规则。",
+     "drop": "全套绑 Cloudflare 账号与域名；你已有 Nginx 反代 + Let's Encrypt 面板，别硬改成 CF 方案。"
+    },
+    {
+     "full_name": "beilunyang/moemail",
+     "url": "https://github.com/beilunyang/moemail",
+     "stars": 2862,
+     "forks": 2607,
+     "lang": "TypeScript",
+     "license": "MIT",
+     "pushed_at": "2026-08-29T10:20:42Z",
+     "desc": "A cute temporary email service built with NextJS + Cloudflare technology stack | 一个基于 NextJS + Cloudflare 技术栈构建的可爱临时邮箱服务",
+     "take": "NextJS + CF 的前端交互：收件实时刷新、验证码高亮。",
+     "drop": "同样依赖 CF D1/KV，迁移成本高。"
+    },
+    {
+     "full_name": "akazwz/smail",
+     "url": "https://github.com/akazwz/smail",
+     "stars": 952,
+     "forks": 193,
+     "lang": "TypeScript",
+     "license": "MIT",
+     "pushed_at": "2026-12-26T08:30:00Z",
+     "desc": "Temporary email on Cloudflare Workers, with a real-time inbox. 临时邮箱",
+     "take": "Workers 里的极小程序，SQL 与鉴权「少即是多」的写法。",
+     "drop": "功能面很窄，只适合参考实现。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/agent-skills",
+   "repo_url": "https://github.com/AthenDrakomin-hub/agent-skills",
+   "name": "agent-skills",
+   "lang": "Python",
+   "stars": 0,
+   "desc": "A collection of reusable AI Agent Skills for development, DevOps, and content automation.",
+   "line": "AI Agent Skills 集合",
+   "pushed_at": "2026-10-22T07:41:24Z",
+   "refs": [
+    {
+     "full_name": "anthropics/skills",
+     "url": "https://github.com/anthropics/skills",
+     "stars": 212492,
+     "forks": 24778,
+     "lang": "Python",
+     "license": "",
+     "pushed_at": "2026-12-22T19:50:01Z",
+     "desc": "Public repository for Agent Skills",
+     "take": "SKILL.md 的标准结构（front matter + 何时用 + 步骤 + 示例），这是 skill 可移植的格式。",
+     "drop": "官方 skills 偏 Claude Code 生态；你的集合要兼容多个 harness，格式要保持中立。"
+    },
+    {
+     "full_name": "mattpocock/skills",
+     "url": "https://github.com/mattpocock/skills",
+     "stars": 357966,
+     "forks": 30296,
+     "lang": "Shell",
+     "license": "MIT",
+     "pushed_at": "2026-12-23T14:30:54Z",
+     "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+     "take": "小步、可组合的工程习惯类 skill（review 清单等），粒度小好复用。",
+     "drop": "个人风格浓，别整包照搬。"
+    },
+    {
+     "full_name": "obra/superpowers",
+     "url": "https://github.com/obra/superpowers",
+     "stars": 344063,
+     "forks": 30476,
+     "lang": "Shell",
+     "license": "MIT",
+     "pushed_at": "2026-12-25T21:18:50Z",
+     "desc": "An agentic skills framework & software development methodology that works.",
+     "take": "skill 的迭代/测试工作法：怎么验证一个 skill 真有用。",
+     "drop": "偏方法论，落地要自己写。"
+    },
+    {
+     "full_name": "addyosmani/agent-skills",
+     "url": "https://github.com/addyosmani/agent-skills",
+     "stars": 126873,
+     "forks": 13196,
+     "lang": "JavaScript",
+     "license": "MIT",
+     "pushed_at": "2026-12-23T22:32:00Z",
+     "desc": "Production-grade engineering skills for AI coding agents.",
+     "take": "工程类 skills 的分类方式（build / test / review / ship）。",
+     "drop": "同样偏 Claude 生态，接口不通用。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/Fully-Automated-Community-System",
+   "repo_url": "https://github.com/AthenDrakomin-hub/Fully-Automated-Community-System",
+   "name": "Fully-Automated-Community-System",
+   "lang": "TypeScript",
+   "stars": 0,
+   "desc": "飞书/Lark 防风控 Agent 社群矩阵:纯 Python 零外部二进制 + React 控制台,多账号群运营",
+   "line": "飞书 / Lark 社群矩阵 Agent",
+   "pushed_at": "2026-12-16T18:52:24Z",
+   "refs": [
+    {
+     "full_name": "langbot-app/LangBot",
+     "url": "https://github.com/langbot-app/LangBot",
+     "stars": 27270,
+     "forks": 2571,
+     "lang": "Python",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-26T15:42:10Z",
+     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT",
+     "take": "「平台适配器 → 流水线 → LLM」三段结构，新增一个平台只写 adapter；你的多账号矩阵也该把「账号/平台适配」与业务 SOP 分开。",
+     "drop": "它是聊天机器人框架，不是社群矩阵，防风控/多账号调度它没做。"
+    },
+    {
+     "full_name": "AstrBotDevs/AstrBot",
+     "url": "https://github.com/AstrBotDevs/AstrBot",
+     "stars": 48856,
+     "forks": 3890,
+     "lang": "Python",
+     "license": "AGPL-3.0",
+     "pushed_at": "2026-12-26T17:39:07Z",
+     "desc": "在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature.",
+     "take": "插件体系 + 事件总线，群管理指令当插件挂上去。",
+     "drop": "偏轻聊天，不涉及多账号环境隔离。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/sadtalker-deploy",
+   "repo_url": "https://github.com/AthenDrakomin-hub/sadtalker-deploy",
+   "name": "sadtalker-deploy",
+   "lang": "Python",
+   "stars": 0,
+   "desc": "数字人说话视频生成器 SadTalker免费部署",
+   "line": "数字人视频（SadTalker 部署）",
+   "pushed_at": "2026-10-26T13:04:32Z",
+   "refs": [
+    {
+     "full_name": "lipku/LiveTalking",
+     "url": "https://github.com/lipku/LiveTalking",
+     "stars": 12214,
+     "forks": 2004,
+     "lang": "Python",
+     "license": "Apache-2.0",
+     "pushed_at": "2026-12-17T12:06:36Z",
+     "desc": "Real time interactive streaming digital human",
+     "take": "「音频流 → 口型 → 推流」的实时链路（WebRTC）；你现在是离线出片，想实时化就看它。",
+     "drop": "要 GPU 与实时推理环境，成本高。"
+    },
+    {
+     "full_name": "Kedreamix/Linly-Talker",
+     "url": "https://github.com/Kedreamix/Linly-Talker",
+     "stars": 3491,
+     "forks": 554,
+     "lang": "Python",
+     "license": "MIT",
+     "pushed_at": "2026-02-10T05:17:05Z",
+     "desc": "Digital Avatar Conversational System - Linly-Talker. Linly-Talker is an intelligent AI system that combines large language models (LLMs) with visual models to create a novel human-AI interaction method. It integrates var",
+     "take": "ASR + LLM + TTS + 数字人串成一套对话系统的一体化拼法。",
+     "drop": "组件多、版本互相牵制，升级痛苦。"
+    },
+    {
+     "full_name": "andyhuo520/digital-human-koubo",
+     "url": "https://github.com/andyhuo520/digital-human-koubo",
+     "stars": 2475,
+     "forks": 541,
+     "lang": "TypeScript",
+     "license": "MIT",
+     "pushed_at": "2026-10-31T12:05:46Z",
+     "desc": "AI digital-human talking-head videos from one photo: Renoise MCP generation + 5 editing styles + 48 creator-grade packaging components. Agent skill for Claude Code / Codex / OpenClaw / WorkBuddy …",
+     "take": "单图生成口播视频的流程，前端（TS）处理也可以参考。",
+     "drop": "同样只是离线生成，实时交互不行。"
+    }
+   ]
+  },
+  {
+   "repo": "AthenDrakomin-hub/libappcore-reverse",
+   "repo_url": "https://github.com/AthenDrakomin-hub/libappcore-reverse",
+   "name": "libappcore-reverse",
+   "lang": "C++",
+   "stars": 0,
+   "desc": "libappcore.dylib 逆向复刻:iOS 取证代理端 1.6MB,还原源码/通信协议/利用链/后台控制",
+   "line": "iOS dylib 逆向复刻",
+   "pushed_at": "2026-10-13T17:58:03Z",
+   "refs": [
+    {
+     "full_name": "frida/frida",
+     "url": "https://github.com/frida/frida",
+     "stars": 23345,
+     "forks": 2428,
+     "lang": "Meson",
+     "license": "NOASSERTION",
+     "pushed_at": "2026-12-23T12:36:39Z",
+     "desc": "Main repo for hosting release binaries",
+     "take": "动态 hook 生态：用脚本验证偏移与参数，比硬编码地址稳。",
+     "drop": "Frida 本身易被检测；当验证工具用，不要当运行时依赖。"
+    }
+   ]
+  }
+ ]
+}

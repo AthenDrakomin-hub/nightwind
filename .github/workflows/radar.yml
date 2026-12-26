@@ -63,6 +63,7 @@ jobs:
           python scripts/yf_topics_cn.py || echo "cn topics failed"
           python scripts/yf_indie.py || echo "indie failed"
           python scripts/yf_sms.py || echo "sms failed"
+          python scripts/yf_mirror.py || echo "mirror failed"
           python scripts/yf_discover.py || echo "discover failed"
           python scripts/rebuild_index.py
 
